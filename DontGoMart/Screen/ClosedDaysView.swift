@@ -277,13 +277,12 @@ struct ClosedDaysView: View {
                     PlusInviteCard()
                         .padding(.horizontal)
                 }
-                nextClosedDateCard
+                upcomingClosedDatesCard
                 RestaurantWeekCard()
                 // 펼친 화면에서는 캘린더가 결과 쪽 판에 이미 서 있다.
                 if !fold.isUnfolded {
                     calendarButton
                 }
-                upcomingClosedDatesCard
             }
             .padding(.vertical)
         }
@@ -440,79 +439,7 @@ struct ClosedDaysView: View {
         }
     }
 
-    // MARK: - 다음 휴무일
-
-    private var nextClosedDateCard: some View {
-        let calendar = Calendar.app
-        let today = calendar.startOfDay(for: Date())
-
-        let selectedMartTypes = martSelection.getSelectedMartTypes()
-        let nextClosedDate = tasks
-            .filter { task in
-                selectedMartTypes.contains(task.type) && task.taskDate >= today
-            }
-            .sorted { $0.taskDate < $1.taskDate }
-            .first
-
-        let daysUntil = nextClosedDate.flatMap { closedDate in
-            calendar.dateComponents([.day], from: today, to: calendar.startOfDay(for: closedDate.taskDate)).day
-        }
-
-        let cardAccessibilityLabel: String
-        if let days = daysUntil, let closedDate = nextClosedDate {
-            let header = String(localized: "다음 휴무일", defaultValue: "Next closed day")
-            let dateText = closedDate.taskDate.appFormatted(date: .long)
-            cardAccessibilityLabel = "\(header), \(closedDate.type.displayName), \(dateText), \(spokenDaysUntil(days))"
-        } else {
-            cardAccessibilityLabel = String(localized: "다음 휴무일 정보 없음", defaultValue: "No closed day info")
-        }
-
-        return VStack(spacing: 12) {
-            HStack {
-                Text("다음 휴무일")
-                    .font(.headline)
-                    .accessibilityAddTraits(.isHeader)
-                Spacer()
-            }
-
-            if let days = daysUntil, let closedDate = nextClosedDate {
-                HStack(alignment: .center) {
-                    VStack(alignment: .leading, spacing: 6) {
-                        Text(operationStatusManager.formatDDay(days))
-                            .font(.title.bold())
-                            .foregroundColor(Color("Pink"))
-                        Text(closedDate.taskDate.appFormatted(date: .long))
-                            .font(.subheadline)
-                            .foregroundColor(.secondary)
-                        Text(closedDate.type.displayName)
-                            .font(.subheadline.bold())
-                            .foregroundColor(closedDate.type.themeColor)
-                    }
-                    Spacer()
-                }
-            } else {
-                Text("휴무일 정보 없음")
-                    .foregroundColor(.secondary)
-            }
-        }
-        .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 16)
-                .fill(Color(.systemGray6))
-        )
-        .padding(.horizontal)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(cardAccessibilityLabel))
-    }
-
     private let operationStatusManager = OperationStatusManager.shared
-
-    /// VoiceOver 가 D-Day 를 자연스럽게 읽도록 일수를 풀어서 표현한다.
-    private func spokenDaysUntil(_ days: Int) -> String {
-        if days <= 0 { return String(localized: "오늘 휴무", defaultValue: "Closed today") }
-        if days == 1 { return String(localized: "내일 휴무", defaultValue: "Closed tomorrow") }
-        return String(format: String(localized: "%lld일 남음", defaultValue: "%lld days left"), locale: .app, days)
-    }
 
     // MARK: - 캘린더 버튼
 
@@ -566,7 +493,8 @@ struct ClosedDaysView: View {
             } else {
                 VStack(spacing: 10) {
                     ForEach(groups, id: \.date) { group in
-                        closedDayCard(date: group.date, marts: group.marts, days: group.days)
+                        closedDayCard(date: group.date, marts: group.marts, days: group.days,
+                                      isNext: group.date == groups.first?.date)
                     }
                 }
             }
@@ -580,7 +508,8 @@ struct ClosedDaysView: View {
     }
 
     /// 휴무일을 날짜별로 묶어 한눈에 보이도록 한 카드.
-    private func closedDayCard(date: Date, marts: [MetaMartsClosedDays], days: Int) -> some View {
+    /// 맨 첫 줄(`isNext`)은 '다음 휴무일' 노릇을 하므로 며칠 남았는지를 한 단계 크게 보인다.
+    private func closedDayCard(date: Date, marts: [MetaMartsClosedDays], days: Int, isNext: Bool = false) -> some View {
         let calendar = Calendar.app
         let dayNumber = calendar.component(.day, from: date)
         let weekdayIndex = calendar.component(.weekday, from: date) // 1 = 일요일
@@ -620,7 +549,7 @@ struct ClosedDaysView: View {
             // 직관적 상대 표현 + 휴무 마트 목록 (색상으로 구분)
             VStack(alignment: .leading, spacing: 6) {
                 Text(relativeDayPhrase(date: date, days: days))
-                    .font(.subheadline.bold())
+                    .font(isNext ? .title3.bold() : .subheadline.bold())
                     .foregroundColor(isSoon ? Color("Pink") : .primary)
 
                 ForEach(marts) { mart in
@@ -639,7 +568,7 @@ struct ClosedDaysView: View {
 
             // D-day 배지
             Text(operationStatusManager.formatDDay(days))
-                .font(.subheadline.bold())
+                .font(isNext ? .title2.bold() : .subheadline.bold())
                 .foregroundColor(isSoon ? Color("OnPink") : Color("Pink"))
                 .padding(.horizontal, 12)
                 .padding(.vertical, 7)
