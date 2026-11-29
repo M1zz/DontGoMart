@@ -102,10 +102,10 @@ struct ShareCardView: View {
         }
     }
 
-    /// 위젯 머리글. 오늘·내일은 큰 글씨가 이미 말하므로 일반 문구로 바꿔 같은 말이 두 번 나오지 않게 한다.
-    private var caption: String {
+    /// 위젯 머리글. 오늘·내일은 큰 글씨가 이미 말하므로 비운다.
+    private var caption: String? {
         daysUntilHero <= 1
-            ? String(localized: "마트 휴무 알림", defaultValue: "Store closure alert")
+            ? nil
             : String(format: String(localized: "%@ 휴무", defaultValue: "%@ closed"), payload.phrase)
     }
 
@@ -202,9 +202,11 @@ struct ShareCardView: View {
             HStack(spacing: 12) {
                 dateBadge
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(caption)
-                        .font(.system(size: isStory ? 15 : 13, weight: .semibold))
-                        .foregroundColor(.gray)
+                    if let caption {
+                        Text(caption)
+                            .font(.system(size: isStory ? 15 : 13, weight: .semibold))
+                            .foregroundColor(.gray)
+                    }
                     Text(headline)
                         .font(.system(size: isStory ? 36 : 32, weight: .heavy))
                         .foregroundColor(Self.closedRed)

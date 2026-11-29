@@ -83,14 +83,4 @@ class OperationStatusManager: ObservableObject {
     func canGoToday(for martType: MartType) -> Bool {
         return checkStatus(for: martType) == .open
     }
-
-    func formatDDay(_ days: Int) -> String {
-        if days == 0 {
-            return String(localized: "오늘", defaultValue: "Today")
-        } else if days == 1 {
-            return String(localized: "내일", defaultValue: "Tomorrow")
-        } else {
-            return "D-\(days)"
-        }
-    }
 }

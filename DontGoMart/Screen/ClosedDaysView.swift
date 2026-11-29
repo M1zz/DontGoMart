@@ -439,8 +439,6 @@ struct ClosedDaysView: View {
         }
     }
 
-    private let operationStatusManager = OperationStatusManager.shared
-
     // MARK: - 캘린더 버튼
 
     private var calendarButton: some View {
@@ -565,16 +563,6 @@ struct ClosedDaysView: View {
             }
 
             Spacer(minLength: 0)
-
-            // D-day 배지
-            Text(operationStatusManager.formatDDay(days))
-                .font(isNext ? .title2.bold() : .subheadline.bold())
-                .foregroundColor(isSoon ? Color("OnPink") : Color("Pink"))
-                .padding(.horizontal, 12)
-                .padding(.vertical, 7)
-                .background(
-                    Capsule().fill(isSoon ? Color("Pink") : Color("Pink").opacity(0.12))
-                )
         }
         .padding(10)
         .background(
