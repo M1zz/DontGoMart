@@ -45,13 +45,14 @@ struct SettingsView: View {
                 customMartSection
                 notificationSection
                 planSection
-                supportSection
                 Section {
                     LeeoSupportSection<DontGoMartSpec>()
                     // 앞으로 만들 기능 — 원본은 DontGoMartRoadmap.swift
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                     LeeoShareAppLink<DontGoMartSpec>()
+                    // 응원(팁) — 낸 사람에게는 줄에 후원자 배지가 선다. 상품을 못 불러오면 줄이 서지 않는다.
+                    LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
                     if isMasterMode {
                         NavigationLink {
                             LeeoUsageStatsView<DontGoMartSpec>()
@@ -141,18 +142,6 @@ struct SettingsView: View {
             if plans.isLegacy {
                 Text("모든 기능이 무료일 때부터 써 주셔서 Pro를 그대로 드려요.")
             }
-        }
-    }
-
-    // MARK: - Support Section (팁 — 리이오의 다른 앱과 같은 LeeoKit 팁 화면)
-
-    /// 낸 사람에게는 줄에 후원자 배지(응원 단계 · 점수)가 선다. 상품을 못 불러오면 줄이 서지 않는다.
-    private var supportSection: some View {
-        Section(
-            header: Text("응원하기"),
-            footer: Text("응원은 기능을 열지 않는 순수한 후원이에요. 몇 번이든 보낼 수 있어요.")
-        ) {
-            LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
         }
     }
 
