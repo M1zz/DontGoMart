@@ -50,9 +50,9 @@ enum ReviewManager {
         defaults.set(currentCount + 1, forKey: meaningfulActionsCountKey)
     }
 
-    // MARK: - 인앱 리뷰 요청 (SKStoreReviewController)
+    // MARK: - 인앱 리뷰 요청 (AppStore.requestReview)
 
-    static func requestReviewIfAppropriate() {
+    @MainActor static func requestReviewIfAppropriate() {
         let defaults = UserDefaults.standard
         let appOpenCount = defaults.integer(forKey: appOpenCountKey)
         let meaningfulActions = defaults.integer(forKey: meaningfulActionsCountKey)
@@ -76,9 +76,9 @@ enum ReviewManager {
         defaults.set(Date(), forKey: lastReviewRequestDateKey)
     }
 
-    private static func requestReview() {
+    @MainActor private static func requestReview() {
         if let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene {
-            SKStoreReviewController.requestReview(in: windowScene)
+            AppStore.requestReview(in: windowScene)
         }
     }
 
