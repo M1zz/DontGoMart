@@ -41,10 +41,10 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                planSection
                 martSelectionSection
                 customMartSection
                 notificationSection
-                planSection
                 Section {
                     LeeoSupportSection<DontGoMartSpec>()
                     // 앞으로 만들 기능 — 원본은 DontGoMartRoadmap.swift
