@@ -16,7 +16,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 언어별 칸에 올린
 
 ### 키워드
 
-문닫는날,정기휴무,휴점,마트쉬는날,영업일,수요일,대형마트,창고형,영업시간,쉬는날,일요일,마트영업시간,대형마트휴무,격주휴무,마트달력,둘째넷째,달력,알람
+문닫는날,정기휴무,휴점,마트쉬는날,영업일,수요일,대형마트,창고형,영업시간,쉬는날,일요일,마트영업시간,대형마트휴무,격주휴무,마트달력,둘째넷째,달력,알람,설날,추석,식당휴무,단골식당
 
 ### 프로모션 텍스트
 
@@ -79,7 +79,7 @@ Know before you go shopping
 
 ### 키워드
 
-hours,opening,store hours korea,busan,holidays,hypermarket,expat,seoul,korean,warehouse,closure
+hours,opening,busan,holidays,hypermarket,expat,seoul,korean,warehouse,closure,grocery,supermarket
 
 ### 프로모션 텍스트
 
@@ -394,7 +394,7 @@ DontGoMart：超市公休日
 
 ### 키워드
 
-韓國,大賣場,倉儲量販,營業時間,週日,週三,國定假日,春節,中秋,購物,行事曆,餐廳,小工具,首爾,釜山,濟州,蔚山,購物清單,倒數,鎖定畫面,旅遊,韓國旅行
+韓國,大賣場,倉儲量販,營業時間,週日,週三,國定假日,春節,中秋,購物,行事曆,餐廳,小工具,首爾,釜山,濟州,蔚山,購物清單,倒數,鎖定畫面,旅遊,韓國旅行,量販店,休息日,營業日,購物提醒,大邱
 
 ### 프로모션 텍스트
 
@@ -646,7 +646,7 @@ Mai più viaggi a vuoto
 
 ### 키워드
 
-supermercato,ipermercato,Corea,Seul,orari,domenica,mercoledì,festivi,Chuseok,spesa,widget
+supermercato,ipermercato,Corea,Seul,orari,domenica,mercoledì,festivi,Chuseok,spesa,widget,calendario
 
 ### 프로모션 텍스트
 
@@ -709,7 +709,7 @@ Chega de viagem perdida
 
 ### 키워드
 
-supermercado,hipermercado,Coreia,Seul,horários,domingo,quarta,feriados,Chuseok,compras,widget
+supermercado,hipermercado,Coreia,Seul,horários,domingo,quarta,feriados,Chuseok,compras,widget,loja
 
 ### 프로모션 텍스트
 
@@ -835,7 +835,7 @@ Không lo đi uổng công
 
 ### 키워드
 
-siêu thị,Hàn Quốc,Seoul,giờ mở cửa,chủ nhật,ngày lễ,Chuseok,mua sắm,nhắc nhở,lịch,nhà hàng
+siêu thị,Hàn Quốc,Seoul,giờ mở cửa,chủ nhật,ngày lễ,Chuseok,mua sắm,nhắc nhở,lịch,nhà hàng,Busan
 
 ### 프로모션 텍스트
 
@@ -961,7 +961,7 @@ Ingen spildte ture
 
 ### 키워드
 
-supermarked,Korea,Seoul,åbningstider,søndag,onsdag,helligdage,Chuseok,indkøb,kalender,widget
+supermarked,Korea,Seoul,åbningstider,søndag,onsdag,helligdage,Chuseok,indkøb,kalender,widget,butik
 
 ### 프로모션 텍스트
 
@@ -1024,7 +1024,7 @@ DontGoMart: Μέρες κλεισίματος
 
 ### 키워드
 
-σουπερμάρκετ,Κορέα,Σεούλ,ωράριο,Κυριακή,Τετάρτη,αργίες,Τσουσόκ,ψώνια,ημερολόγιο,εστιατόριο
+σουπερμάρκετ,Κορέα,Σεούλ,ωράριο,Κυριακή,Τετάρτη,αργίες,Τσουσόκ,ψώνια,ημερολόγιο,εστιατόριο,widget
 
 ### 프로모션 텍스트
 
@@ -1087,7 +1087,7 @@ Ei turhia kauppareissuja
 
 ### 키워드
 
-supermarket,Korea,Soul,aukioloajat,sunnuntai,keskiviikko,pyhäpäivät,Chuseok,ostokset,widget
+supermarket,Korea,Soul,aukioloajat,sunnuntai,keskiviikko,pyhäpäivät,Chuseok,ostokset,widget,kauppa
 
 ### 프로모션 텍스트
 
@@ -1150,7 +1150,7 @@ Anti bolak-balik sia-sia
 
 ### 키워드
 
-supermarket,Korea,Seoul,jam buka,Minggu,Rabu,libur,Chuseok,belanja,kalender,widget,restoran
+supermarket,Korea,Seoul,jam buka,Minggu,Rabu,libur,Chuseok,belanja,kalender,widget,restoran,Busan
 
 ### 프로모션 텍스트
 
@@ -1213,7 +1213,7 @@ Ingen bortkastede turer
 
 ### 키워드
 
-supermarked,Korea,Seoul,åpningstider,søndag,onsdag,helligdager,Chuseok,innkjøp,kalender,widget
+supermarked,Korea,Seoul,åpningstider,søndag,onsdag,helligdager,Chuseok,innkjøp,kalender,widget,Busan
 
 ### 프로모션 텍스트
 
@@ -1276,7 +1276,7 @@ Nooit meer voor niets
 
 ### 키워드
 
-supermarkt,Korea,Seoul,openingstijden,zondag,woensdag,feestdagen,Chuseok,boodschappen,widget
+supermarkt,Korea,Seoul,openingstijden,zondag,woensdag,feestdagen,Chuseok,boodschappen,widget,Busan
 
 ### 프로모션 텍스트
 
@@ -1402,7 +1402,7 @@ Inga onödiga resor
 
 ### 키워드
 
-stormarknad,Korea,Seoul,öppettider,söndag,onsdag,helgdagar,Chuseok,inköp,kalender,widget
+stormarknad,Korea,Seoul,öppettider,söndag,onsdag,helgdagar,Chuseok,inköp,kalender,widget,butik,Busan
 
 ### 프로모션 텍스트
 
@@ -1465,7 +1465,7 @@ Boşuna yola çıkma
 
 ### 키워드
 
-süpermarket,hipermarket,Kore,Seul,pazar,çarşamba,tatil,Chuseok,alışveriş,takvim,widget
+süpermarket,hipermarket,Kore,Seul,pazar,çarşamba,tatil,Chuseok,alışveriş,takvim,widget,market,Busan
 
 ### 프로모션 텍스트
 
