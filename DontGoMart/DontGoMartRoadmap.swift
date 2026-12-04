@@ -16,6 +16,8 @@ import LeeoKit
 
 extension DontGoMartSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 일력 홈 — 한 번에 바꾸지 않고 먼저 켜 볼 수 있게 둔다. 모두에게 낼 때 .shipped 로 옮기고 옛 홈을 지운다.
+        .newDesign(),
         // MARK: 지금 만들고 있어요 (손쉬운 사용)
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: a11y.voiceover"),
