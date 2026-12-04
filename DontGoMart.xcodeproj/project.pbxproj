@@ -16,6 +16,7 @@
 		58AA3ECF2ECF56B0007D4BBD /* CustomMartManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E2B177256F4A4897EC2274 /* CustomMartManager.swift */; };
 		58AA3ED02ECF56C0007D4BBD /* CustomMart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A31C4AAD3D0F423DA964E0D9 /* CustomMart.swift */; };
 		58B127DD2A3D3673004040EA /* ClosedDayCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B127DC2A3D3673004040EA /* ClosedDayCalendarView.swift */; };
+		DAB127DD2A3D3673004040D7 /* DayPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB127DC2A3D3673004040D7 /* DayPageView.swift */; };
 		58B693D02A3B56E800FF904B /* DontGoMartApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B693CF2A3B56E800FF904B /* DontGoMartApp.swift */; };
 		58B693D22A3B56E800FF904B /* ClosedDaysView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B693D12A3B56E800FF904B /* ClosedDaysView.swift */; };
 		58B693D42A3B56E900FF904B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 58B693D32A3B56E900FF904B /* Assets.xcassets */; };
@@ -132,6 +133,7 @@
 		589D5F482A433EFD00DB3CCF /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
 		589D5F4A2A43443C00DB3CCF /* DontGoMart.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DontGoMart.entitlements; sourceTree = "<group>"; };
 		58B127DC2A3D3673004040EA /* ClosedDayCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosedDayCalendarView.swift; sourceTree = "<group>"; };
+		DAB127DC2A3D3673004040D7 /* DayPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPageView.swift; sourceTree = "<group>"; };
 		58B693CC2A3B56E800FF904B /* DontGoMart.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DontGoMart.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		58B693CF2A3B56E800FF904B /* DontGoMartApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DontGoMartApp.swift; sourceTree = "<group>"; };
 		58B693D12A3B56E800FF904B /* ClosedDaysView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosedDaysView.swift; sourceTree = "<group>"; };
@@ -257,6 +259,7 @@
 			children = (
 				194B39D9FD06434D8FB0F292 /* CustomMartEditView.swift */,
 				58B127DC2A3D3673004040EA /* ClosedDayCalendarView.swift */,
+				DAB127DC2A3D3673004040D7 /* DayPageView.swift */,
 				58B693D12A3B56E800FF904B /* ClosedDaysView.swift */,
 				58446A272A59493C001CC9D1 /* SettingsView.swift */,
 				D0075D4300000000000000A3 /* ShareCardView.swift */,
@@ -602,6 +605,7 @@
 				9C40A1022F2B1A0100AF1279 /* UsageReporter.swift in Sources */,
 				9C2035772F2AE58000AF1279 /* ReviewManager.swift in Sources */,
 				58B127DD2A3D3673004040EA /* ClosedDayCalendarView.swift in Sources */,
+				DAB127DD2A3D3673004040D7 /* DayPageView.swift in Sources */,
 				C3F7E7342D2CACF5003B7762 /* WidgetManager.swift in Sources */,
 				58D40AD12CDF81A5008C6458 /* Date+Ext.swift in Sources */,
 				58D40AD32CDF8E15008C6458 /* MartClosedData.swift in Sources */,
@@ -1037,7 +1041,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.60.0;
+				minimumVersion = 3.63.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

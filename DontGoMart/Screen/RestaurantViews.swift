@@ -37,9 +37,12 @@ struct RestaurantWeekCard: View {
                 closedList(days)
             }
         }
-        .padding()
-        .background(RoundedRectangle(cornerRadius: 16).fill(Color(.systemGray6)))
-        .padding(.horizontal)
+        // 일력의 한 단: 둥근 판 대신 위에 굵은 줄 하나
+        .padding(.top, 14)
+        .overlay(alignment: .top) { Rectangle().fill(Color.primary).frame(height: 3) }
+        .padding(.horizontal, 20)
+        .frame(maxWidth: 560)
+        .frame(maxWidth: .infinity)
         .sheet(isPresented: $isShowingList) { RestaurantListView() }
         .sheet(isPresented: $isShowingAdd) { RestaurantEditView() }
     }
@@ -56,8 +59,9 @@ struct RestaurantWeekCard: View {
                     .font(.headline)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 12)
-                    .background(Capsule().fill(Color("Pink")))
-                    .foregroundColor(Color("OnPink"))
+                    .foregroundColor(.primary)
+                    .overlay(Rectangle().strokeBorder(Color.primary, lineWidth: 2))
+                    .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
             .accessibilityHint(Text("네이버지도 공유 링크나 스크린샷으로 추가할 수 있습니다"))
@@ -120,11 +124,11 @@ struct RestaurantDayCell: View {
                 .minimumScaleFactor(0.6)
             Text("\(Calendar.app.component(.day, from: day.date))")
                 .font(.body)
-                .foregroundColor(isToday ? Color("OnPink") : .primary)
+                .foregroundColor(isToday ? Color(.systemBackground) : .primary)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
                 .frame(width: circleSize, height: circleSize)
-                .background(Circle().fill(isToday ? Color("Pink") : Color.clear))
+                .background(isToday ? Color.primary : Color.clear)
             ClosedDots(colors: day.closed.map { Color(hex: $0.color) ?? .orange })
                 .frame(height: 8)
         }
