@@ -80,8 +80,10 @@ struct CustomMartEditView: View {
             }
             .navigationTitle(editingMart == nil ? "커스텀 마트 추가" : "커스텀 마트 편집")
             #if DEBUG
-            .onAppear {
+            .task {
+                // 이 시트가 다 올라온 뒤에 열어야 한다 — onAppear 에서 바로 켜면 다음 시트가 뜨지 않는다
                 if UserDefaults.standard.string(forKey: "ScreenshotScreen") == "pattern" {
+                    try? await Task.sleep(for: .milliseconds(900))
                     showingPatternEditor = true
                 }
             }
