@@ -265,7 +265,7 @@ body { background:#131316; }
 .sub { color:#77777d; text-align:center; margin-top:48px; }
 .wrap { display:flex; justify-content:center; margin-top:140px; }
 .phone { width:880px; border-color:#48484e;
-  box-shadow: 0 0 160px rgba(255,90,120,.22), 40px 70px 110px rgba(0,0,0,.55); }
+  box-shadow: 0 0 160px rgba(230,60,55,.22), 40px 70px 110px rgba(0,0,0,.55); }
 """,
 }
 

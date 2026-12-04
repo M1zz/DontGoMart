@@ -95,7 +95,7 @@ SEARCH = {
 # 오른쪽에서 왼쪽으로 읽는 언어 — 검색 결과는 거울처럼 놓는다(글은 오른쪽, 기기는 왼쪽)
 RTL = {"ar"}
 
-ACCENT = "#F0566A"   # 앱의 분홍(D-Day · 휴무 표시)
+ACCENT = "#B81F1F"   # 앱의 빨간 날 색(Pink colorset 라이트 — D-Day · 휴무 표시)
 # ⚠️ 바탕 · 글자색은 마케팅 스크린샷(make_marketing_screenshots.py)과 같다.
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -104,7 +104,7 @@ body { background:#f6f5f3; position:relative;
   font-family:-apple-system,"Apple SD Gothic Neo","Helvetica Neue",sans-serif; }
 .glow { position:absolute; border-radius:50%%; filter:blur(160px); pointer-events:none; }
 .text { position:absolute; display:flex; flex-direction:column; justify-content:center; }
-.eyebrow { font-weight:700; color:#F0566A; letter-spacing:-0.01em; line-height:1.15; }
+.eyebrow { font-weight:700; color:#B81F1F; letter-spacing:-0.01em; line-height:1.15; }
 .headline { font-weight:800; color:#141416; letter-spacing:-0.03em; line-height:1.16; text-wrap:balance; }
 .sub { font-weight:500; color:#8a8a90; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
 :lang(ko) .headline, :lang(ko) .sub, :lang(ko) .eyebrow { word-break:keep-all; }
