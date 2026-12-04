@@ -31,6 +31,13 @@ enum OnboardingGate {
     /// `MartSelectionManager` 는 처음 깨어날 때 기본 마트를 저장하므로, 그보다 먼저 봐야 새 설치를 가려낼 수 있다.
     static func markSeenIfExistingUser() {
         let local = UserDefaults.standard
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") {
+            local.set(false, forKey: seenKey)
+            return
+        }
+        #endif
         guard !local.bool(forKey: seenKey) else { return }
         let shared = UserDefaults(suiteName: Utillity.appGroupId)
         let hasData = shared?.object(forKey: AppStorageKeys.selectedMartTypes) != nil
