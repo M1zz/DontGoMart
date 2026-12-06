@@ -110,11 +110,14 @@ final class AnnouncementManager: ObservableObject {
         defer { isFetching = false }
 
         let config = DontGoMartSpec.feedback
-        let database = CKContainer(identifier: config.containerIdentifier).publicCloudDatabase
+        let containerID = config.containerIdentifier
         let recordID = CKRecord.ID(recordName: "notice_\(config.appIdentifier ?? "default")")
 
         do {
-            let record = try await database.record(for: recordID)
+            // CKContainer(identifier:) 는 켤 때 메인 스레드를 막아 워치독에 죽을 수 있다 — 메인 밖에서 만든다.
+            let record = try await Task.detached {
+                try await CKContainer(identifier: containerID).publicCloudDatabase.record(for: recordID)
+            }.value
             store(Self.announcement(from: record))
         } catch let error as CKError where error.code == .unknownItem {
             // 레코드가 없다 = 공지가 없다. 내려간 공지가 계속 떠 있지 않도록 캐시를 비운다.
