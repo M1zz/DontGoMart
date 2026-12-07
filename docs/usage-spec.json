@@ -7,7 +7,9 @@
   "appId": "com.leeo.DontGoMart",
   "appName": "돈꼬마트",
   "eventLabels": {
-    "mart_changed": "마트를 바꿈"
+    "mart_changed": "마트를 바꿈",
+    "onboarding_completed": "첫 안내를 끝까지 봄",
+    "onboarding_skipped": "첫 안내를 건너뜀"
   },
   "release": {
     "coreAction": {
@@ -17,6 +19,6 @@
       ],
       "note": "자기가 가는 마트를 골라야 그 마트의 휴무일을 제대로 알려 줄 수 있다."
     },
-    "onboarding": false
+    "onboarding": true
   }
 }

@@ -20,29 +20,38 @@ struct HolidayWidgetEntryView : View {
     }
     
     var body: some View {
-        VStack {
+        // 작은 위젯 한 칸에 세 줄이 다 들어가야 한다. 마트 이름이 길면 글이 줄어들 뿐,
+        // 칸 밖으로 밀려나거나 날짜가 잘리지 않게 줄 수와 줄어드는 한도를 정해 둔다.
+        VStack(spacing: 2) {
             Text(entry.holidayText)
-                    .font(.title3)
-                    .fontWeight(.bold)
-                    .minimumScaleFactor(0.6)
-                    .foregroundColor(.red)
-                    .multilineTextAlignment(.center)
-            
-            HStack(spacing: 0) {
+                .font(.headline)
+                .fontWeight(.bold)
+                .lineLimit(2)
+                .minimumScaleFactor(0.6)
+                .foregroundColor(.red)
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+
+            HStack(spacing: 4) {
                 Text(config.emojiText)
-                    .font(.title)
+                    .font(.title2)
                 Text(entry.date.weekdayDisplayFormat)
                     .font(.title3)
                     .fontWeight(.bold)
+                    .lineLimit(1)
                     .minimumScaleFactor(0.6)
                     .foregroundColor(config.weekdayTextColor)
-                Spacer()
+                Spacer(minLength: 0)
             }
-            
+
             Text(entry.date.dayDisplayFormat)
                 .font(.system(size: 50, weight: .heavy))
+                .lineLimit(1)
+                .minimumScaleFactor(0.5)
                 .foregroundColor(config.dayTextColor)
+                .frame(maxWidth: .infinity)
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .containerBackground(for: .widget) { // 위젯 배경 모디파이어 추가
             LinearGradient(gradient: Gradient(colors: [config.backgroundColor, config.backgroundColor]), startPoint: .top, endPoint: .bottom)
         }

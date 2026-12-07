@@ -69,6 +69,12 @@ enum AppUsage {
         reporter.logEventInBackground(event.rawValue)
     }
 
+    /// 첫 실행 안내를 끝냈다(`onboarding_completed`) · 건너뛰었다(`onboarding_skipped`). 설치당 한 번뿐이라 간격을 두지 않는다.
+    /// 의미 있는 행동이 아니므로 만족도 · 리뷰용 카운트는 올리지 않는다.
+    static func logOnboarding(skipped: Bool) {
+        reporter.logEventInBackground(skipped ? "onboarding_skipped" : "onboarding_completed")
+    }
+
     /// 이 앱만의 대략 지표. 스냅샷의 `metrics` JSON 한 칸에 담겨 스키마 필드를 늘리지 않는다.
     ///
     /// 매니저(MartSelectionManager 등)를 거치지 않고 App Group UserDefaults 를 직접 읽는다 —

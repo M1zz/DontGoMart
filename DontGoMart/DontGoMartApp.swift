@@ -14,10 +14,14 @@ struct DontGoMartApp: App {
     @Environment(\.scenePhase) private var scenePhase
     /// 할인 배너에서 연 페이월
     @State private var showsSalePaywall = false
+    /// 첫 실행 안내를 봤는지 (OnboardingView). 새 설치에만 false.
+    @AppStorage(OnboardingGate.seenKey) private var hasSeenOnboarding = false
 
     init() {
         // 백업 금고 — 예약된 복원 적용 · 업데이트 직전 백업. 저장된 마트를 읽기 전에 가장 먼저.
         LeeoVault.start(DontGoMartSpec.self)
+        // 이미 쓰던 사람은 첫 실행 안내를 건너뛴다. 저장된 마트를 처음 읽기 전에 봐야 새 설치를 가려낼 수 있다.
+        OnboardingGate.markSeenIfExistingUser()
         // 앱 시작 시 즉시 tasks 초기화
         initializeTasks()
         LeeoEngagement.shared.registerLaunch()
@@ -27,38 +31,23 @@ struct DontGoMartApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ClosedDaysView()
-                // 아랍어: 오른쪽에서 왼쪽, 양력, 숫자 0~9
-                .appLocale()
-                // 큰 글씨 접근성 옵션도 레이아웃이 깨지지 않는 선에서 지원 (기본 글씨의 2배 이상).
-                .dynamicTypeSize(...DynamicTypeSize.accessibility3)
-                .leeoSatisfactionCheck(DontGoMartSpec.self)
-                // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
-                .leeoFeedbackReplyNotice(DontGoMartSpec.self)
-                // 유료가 되면 축하, 모든 사용자에게 한 번은 감사 인사 (LeeoKit)
-                .leeoCelebrations(appName: DontGoMartSpec.displayName)
-                // 아이폰 듀오: 창 크기로 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다 (LeeoKit Fold).
-                .foldAware()
-                // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 요금제를 연다 (LeeoKit).
-                .leeoSaleBanner { showsSalePaywall = true }
-                .sheet(isPresented: $showsSalePaywall) { PaywallView() }
-                .onAppear {
-                    WidgetManager.shared.updateWidget()
-                    ReviewManager.incrementAppOpenCount()
-                    ReviewManager.requestReviewIfAppropriate()
-
-                    Task {
-                        await setupSmartNotifications()
+            Group {
+                if hasSeenOnboarding || OnboardingGate.isAutomatedLaunch {
+                    mainScreen
+                } else {
+                    // 첫 실행 안내가 끝나야 본 화면이 선다 — 리뷰 · 만족도 · 할인 배너 · 축하 같은 첫 실행 물음도 그 뒤로 미뤄진다.
+                    OnboardingView { skipped in
+                        AppUsage.logOnboarding(skipped: skipped)
+                        hasSeenOnboarding = true
                     }
-
-                    // 옛 후원자 확인 → LeeoKit 팁 장부로 옮기고, 상품 · 응원 점수를 맞춘다
-                    Task {
-                        await DontGoMartTips.start()
-                    }
-
-                    // 익명 사용 스냅샷 (피드백과 같은 CloudKit 허브로, 12시간에 한 번)
-                    AppUsage.reportSnapshot()
                 }
+            }
+            // 아랍어: 오른쪽에서 왼쪽, 양력, 숫자 0~9
+            .appLocale()
+            // 큰 글씨 접근성 옵션도 레이아웃이 깨지지 않는 선에서 지원 (기본 글씨의 2배 이상).
+            .dynamicTypeSize(...DynamicTypeSize.accessibility3)
+            // 아이폰 듀오: 창 크기로 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다 (LeeoKit Fold).
+            .foldAware()
         }
         .onChange(of: scenePhase) { _, newPhase in
             // 앱이 foreground 로 진입할 때마다 widget 데이터를 다시 push.
@@ -73,6 +62,36 @@ struct DontGoMartApp: App {
                 Task { await RestaurantQuery.reindex() }
             }
         }
+    }
+
+    /// 본 화면과 그 위의 첫 실행 물음들 (만족도 · 답장 · 축하 · 할인 배너 · 리뷰 · 알림 정리).
+    private var mainScreen: some View {
+        ClosedDaysView()
+            .leeoSatisfactionCheck(DontGoMartSpec.self)
+            // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
+            .leeoFeedbackReplyNotice(DontGoMartSpec.self)
+            // 유료가 되면 축하, 모든 사용자에게 한 번은 감사 인사 (LeeoKit)
+            .leeoCelebrations(appName: DontGoMartSpec.displayName)
+            // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 요금제를 연다 (LeeoKit).
+            .leeoSaleBanner { showsSalePaywall = true }
+            .sheet(isPresented: $showsSalePaywall) { PaywallView() }
+            .onAppear {
+                WidgetManager.shared.updateWidget()
+                ReviewManager.incrementAppOpenCount()
+                ReviewManager.requestReviewIfAppropriate()
+
+                Task {
+                    await setupSmartNotifications()
+                }
+
+                // 옛 후원자 확인 → LeeoKit 팁 장부로 옮기고, 상품 · 응원 점수를 맞춘다
+                Task {
+                    await DontGoMartTips.start()
+                }
+
+                // 익명 사용 스냅샷 (피드백과 같은 CloudKit 허브로, 12시간에 한 번)
+                AppUsage.reportSnapshot()
+            }
     }
 
     /// 내장 마트별 휴무 규칙. 커스텀 마트와 동일한 ClosurePattern 으로 선언한다.

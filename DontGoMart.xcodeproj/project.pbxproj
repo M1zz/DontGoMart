@@ -70,6 +70,7 @@
 		D0075D4200000000000000A2 /* SundayStatusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D4100000000000000A1 /* SundayStatusWidget.swift */; };
 		D0075D4400000000000000A4 /* ShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D4300000000000000A3 /* ShareCardView.swift */; };
 		D0075D4600000000000000A6 /* TipCelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D4500000000000000A5 /* TipCelebrationView.swift */; };
+		D0075DF200000000000000F2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075DF100000000000000F1 /* OnboardingView.swift */; };
 		D0075D4800000000000000A8 /* AnnouncementManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D4700000000000000A7 /* AnnouncementManager.swift */; };
 		D0075D4A00000000000000AA /* AnnouncementBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D4900000000000000A9 /* AnnouncementBanner.swift */; };
 		D0075D5100000000000000B1 /* Restaurant.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0075D5000000000000000B0 /* Restaurant.swift */; };
@@ -178,6 +179,7 @@
 		C3F7E7332D2CACF5003B7762 /* WidgetManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetManager.swift; sourceTree = "<group>"; };
 		D0075D4100000000000000A1 /* SundayStatusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SundayStatusWidget.swift; sourceTree = "<group>"; };
 		D0075D4300000000000000A3 /* ShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardView.swift; sourceTree = "<group>"; };
+		D0075DF100000000000000F1 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		D0075D4500000000000000A5 /* TipCelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCelebrationView.swift; sourceTree = "<group>"; };
 		D0075D4700000000000000A7 /* AnnouncementManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnouncementManager.swift; sourceTree = "<group>"; };
 		D0075D4900000000000000A9 /* AnnouncementBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnouncementBanner.swift; sourceTree = "<group>"; };
@@ -264,6 +266,7 @@
 				58446A272A59493C001CC9D1 /* SettingsView.swift */,
 				D0075D4300000000000000A3 /* ShareCardView.swift */,
 				D0075D4500000000000000A5 /* TipCelebrationView.swift */,
+				D0075DF100000000000000F1 /* OnboardingView.swift */,
 				D0075D5500000000000000B5 /* RestaurantViews.swift */,
 				D0075D6500000000000000C5 /* PaywallView.swift */,
 				D0075D4900000000000000A9 /* AnnouncementBanner.swift */,
@@ -617,6 +620,7 @@
 				D0075D4A00000000000000AA /* AnnouncementBanner.swift in Sources */,
 				D0075D4800000000000000A8 /* AnnouncementManager.swift in Sources */,
 				D0075D4600000000000000A6 /* TipCelebrationView.swift in Sources */,
+				D0075DF200000000000000F2 /* OnboardingView.swift in Sources */,
 				D0075D5100000000000000B1 /* Restaurant.swift in Sources */,
 				D0075D5400000000000000B4 /* RestaurantImporter.swift in Sources */,
 				D0075D5A00000000000000BA /* ShareVideoExporter.swift in Sources */,
