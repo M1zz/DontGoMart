@@ -23,7 +23,7 @@ struct DontGoMartApp: App {
         // 이미 쓰던 사람은 첫 실행 안내를 건너뛴다. 저장된 마트를 처음 읽기 전에 봐야 새 설치를 가려낼 수 있다.
         OnboardingGate.markSeenIfExistingUser()
         // 앱 시작 시 즉시 tasks 초기화
-        initializeTasks()
+        Self.initializeTasks()
         LeeoEngagement.shared.registerLaunch()
         // 크래시·멈춤 진단(MetricKit)을 피드백 허브로 보낸다. 실패해도 앱 동작에는 영향이 없다.
         LeeoDiagnostics.shared.start(spec: DontGoMartSpec.self)
@@ -60,6 +60,8 @@ struct DontGoMartApp: App {
             // 단골 식당 Spotlight 색인을 지금 목록에 맞춘다
             if newPhase == .active || newPhase == .background {
                 Task { await RestaurantQuery.reindex() }
+                // Siri 가 마트 이름(나만의 마트 포함)을 알아듣게 한다
+                DontGoMartShortcuts.updateAppShortcutParameters()
             }
         }
     }
@@ -112,7 +114,8 @@ struct DontGoMartApp: App {
                                      ClosurePattern(weeks: [.fourth], weekday: .sunday)]),
     ]
 
-    private func initializeTasks() {
+    /// 휴무일 표(`tasks`)를 채운다. 이미 채워졌으면 그대로 둔다 — Siri 가 앱을 뒤에서 깨울 때도 부른다.
+    static func initializeTasks() {
         // tasks 배열이 이미 초기화되어 있으면 스킵
         guard tasks.isEmpty else { return }
 
@@ -162,7 +165,7 @@ struct DontGoMartApp: App {
     }
 
     // 설날/추석 휴무일 생성 (음력 자동 계산 — 연도 하드코딩 없이 매년 유효)
-    private func generateHolidayTasks(forYear year: Int) -> [MetaMartsClosedDays] {
+    private static func generateHolidayTasks(forYear year: Int) -> [MetaMartsClosedDays] {
         var tasks: [MetaMartsClosedDays] = []
 
         // 작년 ~ 내후년까지 넉넉히 (위젯 지평선 + 연말 롤오버 대비)
