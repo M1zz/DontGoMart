@@ -4,6 +4,183 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 `### 앱스토어 (언어)` 절만 스토어로 나가고, `### 개발 메모` 절은 나가지 않는다.
 확인: `DeployBar --reponotes 돈꼬마트 2.0.9`
 
+## 2026.49.1
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 마트가 여는지 물어볼 수 있어요
+처음 열면 내 마트부터 바로 골라요
+쉬는 날이 빨간색으로 더 잘 보여요
+작은 위젯에서 글자가 잘리지 않아요
+
+### 앱스토어 (영어, en)
+
+Ask Siri if your store is open
+Pick your store right from first launch
+Closed days now stand out in red
+Small widget text no longer gets cut off
+
+### 앱스토어 (영어(영국), en-GB)
+
+Ask Siri if your shop is open
+Pick your shop right from first launch
+Closed days now stand out in red
+Small widget text no longer gets cut off
+
+### 앱스토어 (일본어, ja)
+
+Siriにお店が開いているか聞けます
+初回起動ですぐにお店を選べます
+休業日が赤でより見やすくなりました
+小さいウィジェットの文字切れを直しました
+
+### 앱스토어 (러시아어, ru)
+
+Спросите Siri, открыт ли магазин
+Выберите магазин при первом запуске
+Выходные дни теперь выделены красным
+Текст в малом виджете не обрезается
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+可以问 Siri 超市是否营业
+首次打开即可选择常去的超市
+休息日以红色显示，更加醒目
+小组件上的文字不再被截断
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+可以問 Siri 賣場是否營業
+首次開啟即可選擇常去的賣場
+公休日以紅色顯示，更加醒目
+小工具上的文字不再被截斷
+
+### 앱스토어 (스페인어, es)
+
+Pregunta a Siri si tu tienda abre
+Elige tu tienda nada más abrir la app
+Los días de cierre ahora se ven en rojo
+El widget pequeño ya no corta el texto
+
+### 앱스토어 (독일어, de)
+
+Frag Siri, ob dein Markt geöffnet hat
+Wähle deinen Markt beim ersten Start
+Ruhetage sind jetzt rot hervorgehoben
+Kleines Widget schneidet Text nicht ab
+
+### 앱스토어 (프랑스어, fr)
+
+Demandez à Siri si le magasin ouvre
+Choisissez votre magasin au démarrage
+Les jours de fermeture passent au rouge
+Le petit widget ne coupe plus le texte
+
+### 앱스토어 (이탈리아어, it)
+
+Chiedi a Siri se il negozio è aperto
+Scegli il tuo negozio al primo avvio
+I giorni di chiusura ora sono in rosso
+Il widget piccolo non taglia il testo
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+Pergunte à Siri se o mercado abre
+Escolha seu mercado logo ao abrir o app
+Dias de fechamento agora em vermelho
+O widget pequeno não corta mais o texto
+
+### 앱스토어 (태국어, th)
+
+ถาม Siri ได้ว่าห้างเปิดหรือไม่
+เลือกห้างของคุณได้ตั้งแต่เปิดครั้งแรก
+วันหยุดแสดงเป็นสีแดง เห็นชัดขึ้น
+ข้อความในวิดเจ็ตเล็กไม่ถูกตัดแล้ว
+
+### 앱스토어 (베트남어, vi)
+
+Hỏi Siri xem siêu thị có mở cửa không
+Chọn siêu thị ngay lần mở đầu tiên
+Ngày nghỉ nay hiện màu đỏ, dễ thấy hơn
+Chữ trong tiện ích nhỏ không còn bị cắt
+
+### 앱스토어 (체코어, cs)
+
+Zeptejte se Siri, jestli je otevřeno
+Vyberte si obchod při prvním spuštění
+Zavírací dny jsou nově červeně
+Text v malém widgetu se už neořezává
+
+### 앱스토어 (덴마크어, da)
+
+Spørg Siri, om butikken har åbent
+Vælg din butik ved første start
+Lukkedage vises nu med rødt
+Teksten i den lille widget afkortes ikke
+
+### 앱스토어 (그리스어, el)
+
+Ρωτήστε το Siri αν είναι ανοιχτά
+Επιλέξτε κατάστημα στην πρώτη εκκίνηση
+Οι αργίες φαίνονται πλέον με κόκκινο
+Το κείμενο στο μικρό widget δεν κόβεται
+
+### 앱스토어 (핀란드어, fi)
+
+Kysy Siriltä, onko kauppa auki
+Valitse kauppasi heti alussa
+Sulkemispäivät näkyvät nyt punaisina
+Pienen widgetin teksti ei enää katkea
+
+### 앱스토어 (인도네시아어, id)
+
+Tanya Siri apakah toko buka
+Pilih toko Anda saat pertama membuka
+Hari tutup kini tampil merah
+Teks widget kecil tidak lagi terpotong
+
+### 앱스토어 (노르웨이어, nb)
+
+Spør Siri om butikken er åpen
+Velg butikken din ved første oppstart
+Stengte dager vises nå i rødt
+Teksten i den lille widgeten kuttes ikke
+
+### 앱스토어 (네덜란드어, nl)
+
+Vraag Siri of je winkel open is
+Kies je winkel bij de eerste start
+Sluitingsdagen staan nu in het rood
+Tekst in de kleine widget blijft heel
+
+### 앱스토어 (폴란드어, pl)
+
+Zapytaj Siri, czy sklep jest otwarty
+Wybierz sklep już na samym początku
+Dni zamknięcia są teraz na czerwono
+Tekst w małym widżecie nie jest ucinany
+
+### 앱스토어 (스웨덴어, sv)
+
+Fråga Siri om butiken har öppet
+Välj din butik direkt vid första starten
+Stängda dagar visas nu i rött
+Texten i den lilla widgeten kapas inte
+
+### 앱스토어 (튀르키예어, tr)
+
+Siri’ye market açık mı diye sor
+İlk açılışta marketini hemen seç
+Kapalı günler artık kırmızı görünüyor
+Küçük araç takımında yazı kesilmiyor
+
+### 앱스토어 (아랍어, ar)
+
+اسأل Siri هل المتجر مفتوح
+اختر متجرك من أول تشغيل
+أيام الإغلاق تظهر الآن باللون الأحمر
+النص في الأداة الصغيرة لم يعد مقطوعًا
+
 ## 2.0.13
 
 ### 앱스토어 (한국어)
