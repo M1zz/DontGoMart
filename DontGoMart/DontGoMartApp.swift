@@ -18,15 +18,13 @@ struct DontGoMartApp: App {
     @AppStorage(OnboardingGate.seenKey) private var hasSeenOnboarding = false
 
     init() {
-        // 백업 금고 — 예약된 복원 적용 · 업데이트 직전 백업. 저장된 마트를 읽기 전에 가장 먼저.
-        LeeoVault.start(DontGoMartSpec.self)
+        // LeeoKit 을 켠다 — 백업 금고(예약된 복원 · 업데이트 직전 백업, 저장된 마트를 읽기 전에 가장 먼저) ·
+        // 사용량 · 크래시 진단 · 개발자 공지(피드백 허브 ▸ 운영 ▸ 공지). 실패해도 앱 동작에는 영향이 없다.
+        LeeoKit.bootstrap(DontGoMartSpec.self)
         // 이미 쓰던 사람은 첫 실행 안내를 건너뛴다. 저장된 마트를 처음 읽기 전에 봐야 새 설치를 가려낼 수 있다.
         OnboardingGate.markSeenIfExistingUser()
         // 앱 시작 시 즉시 tasks 초기화
         Self.initializeTasks()
-        LeeoEngagement.shared.registerLaunch()
-        // 크래시·멈춤 진단(MetricKit)을 피드백 허브로 보낸다. 실패해도 앱 동작에는 영향이 없다.
-        LeeoDiagnostics.shared.start(spec: DontGoMartSpec.self)
     }
 
     var body: some Scene {

@@ -38,10 +38,8 @@ struct ClosedDaysView: View {
     @ScaledMetric(relativeTo: .title) private var dateBlockHeight: CGFloat = 68
 
     @StateObject private var martSelection = MartSelectionManager.shared
-    @StateObject private var announcements = AnnouncementManager.shared
     /// Siri · Spotlight 가 연 단골 식당
     @ObservedObject private var router = DontGoMartRouter.shared
-    @Environment(\.scenePhase) private var scenePhase
     /// 아이폰 듀오를 폈는가. 펴면 휴무일 캘린더가 결과 쪽 판에 늘 서 있다.
     @Environment(\.foldLayout) private var fold
 
@@ -72,7 +70,6 @@ struct ClosedDaysView: View {
                 await plans.refresh()
             }
         }
-        .task { await announcements.refresh() }
         .task {
             // 연 구독 중이면 6개월째와 갱신 7일 전에 한 번씩 평생가를 보인다 (LeeoGraduation)
             await plans.refresh()
@@ -101,11 +98,6 @@ struct ClosedDaysView: View {
             }
         }
         #endif
-        .onChange(of: scenePhase) { _, phase in
-            if phase == .active {
-                Task { await announcements.refresh() }
-            }
-        }
         .onOpenURL { url in
             // 위젯 탭 딥링크 → 캘린더 열기
             if url.scheme == Utillity.deepLinkScheme, url.host == "calendar" {
@@ -201,18 +193,9 @@ struct ClosedDaysView: View {
                             )
                             .transition(bannerTransition)
                         }
-                        // 운영자 공지가 있을 때만 (CloudKit 원격 공지)
-                        if let notice = announcements.current {
-                            AnnouncementBanner(
-                                announcement: notice,
-                                onDismiss: { announcements.dismiss(notice) }
-                            )
-                            .transition(bannerTransition)
-                        }
                     }
                 }
                 .animation(.spring(duration: 0.4), value: closingSoonBanner)
-                .animation(.spring(duration: 0.4), value: announcements.current)
         }
         // 후원자 감사 리마인더 — 휴무일에 가끔(1년에 ~3번) '기부의 감사함을 잊지 않았다' 축하
         .overlay {
@@ -658,10 +641,7 @@ struct ClosedDaysView: View {
                           relativeDayPhrase(date: next.date, days: next.days)),
             message: String(format: String(localized: "%1$@ · %2$@ — 장보기는 미리 하세요",
                                            defaultValue: "%1$@ · %2$@ — shop ahead of time"),
-                            formattedCardDate(next.date), names),
-            linkURL: nil,
-            style: .closingSoon,
-            endsAt: nil
+                            formattedCardDate(next.date), names)
         )
     }
 
