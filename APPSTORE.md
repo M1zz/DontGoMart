@@ -79,7 +79,7 @@ When Korean supermarkets close
 
 ### 키워드
 
-hours,opening,busan,holidays,hypermarket,expat,seoul,sunday,warehouse,closure,grocery,widget
+hours,opening,korea,mart,today,expat,seoul,busan,daegu,ulsan,jeju,incheon,sunday,warehouse,grocery
 
 ### 프로모션 텍스트
 
@@ -268,7 +268,7 @@ DontGoMart：超市休业日
 
 ### 키워드
 
-仓储会员店,营业时间,蔚山,超市营业时间,营业日,韩国超市,休息日,韩国购物,春节,通知,济州,釜山,首尔,周三,周日,购物提醒,购物清单,韩国旅行,韩国,节假日,锁屏,日程,倒计时,日历,小组件
+仓储会员店,营业时间,蔚山,超市营业时间,营业日,韩国超市,在韩华人,韩国生活,大邱,休息日,周日,周三,开门时间,大型超市,济州,釜山,首尔,韩国购物,春节,中秋,节假日,小组件,购物提醒,韩国
 
 ### 프로모션 텍스트
 
