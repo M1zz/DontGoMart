@@ -13,17 +13,4 @@ for lang in ar; do
   [ -f "$page" ] && sed -i '' "s/<html lang=\"$lang\">/<html lang=\"$lang\" dir=\"rtl\">/" "$page"
 done
 # 생성기는 "고마운 사람들" 칸(앱에서 응원한 분의 이름)을 모른다. 다시 만들 때마다 되돌려 놓는다.
-python3 - "$ROOT" <<'PY'
-import pathlib, sys
-block = """  <!-- leeo-thanks -->
-  <section id="leeo-thanks" data-app="donkko-mart" data-name="DontGoMart" data-mail="leeo@kakao.com"></section>
-  <script src="https://m1zz.github.io/app-portfolio/thanks.js" defer></script>
-  <!-- /leeo-thanks -->
-"""
-docs = pathlib.Path(sys.argv[1], "docs")
-for page in [docs / "index.html"] + sorted(docs.glob("*/index.html")):
-    text = page.read_text(encoding="utf-8")
-    if "leeo-thanks" not in text and "  <footer>" in text:
-        page.write_text(text.replace("  <footer>", block + "  <footer>", 1), encoding="utf-8")
-PY
 echo "완료: docs/<언어>/index.html"

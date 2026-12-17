@@ -5,6 +5,7 @@
   "email": "leeo@kakao.com",
   "copyright": "DontGoMart",
   "year": 2026,
+  "thanks": {"app": "donkko-mart", "name": "DontGoMart"},
   "color": {"light": "#D32F2F", "dark": "#FF6B61", "darkBg": "#0a0d0f"},
   "shots": ["01-main", "03-marts", "04-pattern", "02-calendar", "05-share"],
   "locales": [
