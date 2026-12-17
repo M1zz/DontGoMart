@@ -51,8 +51,6 @@ struct SettingsView: View {
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                     LeeoShareAppLink<DontGoMartSpec>()
-                    // 응원(팁) — 낸 사람에게는 줄에 후원자 배지가 선다. 상품을 못 불러오면 줄이 서지 않는다.
-                    LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
                     if isMasterMode {
                         NavigationLink {
                             LeeoUsageStatsView<DontGoMartSpec>()
@@ -110,7 +108,7 @@ struct SettingsView: View {
 
     // MARK: - Plan Section (돈꼬마트 Plus · Pro)
 
-    /// 지금 칸 · 요금제 보기, 구독 중이면 구독 관리와 '평생으로 바꾸기', 그리고 구매 복원.
+    /// 지금 칸 · 요금제 보기, 구독 중이면 구독 관리와 '평생으로 바꾸기', 응원(팁), 그리고 구매 복원.
     private var planSection: some View {
         Section {
             Button { showingPaywall = true } label: {
@@ -128,6 +126,8 @@ struct SettingsView: View {
                     }
                 }
             }
+            // 응원(팁): 낸 사람에게는 줄에 후원자 배지가 선다. 상품을 못 불러오면 줄이 서지 않는다.
+            LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
             Button(Utillity.restorePurchases) {
                 Task {
                     restoreMessage = await plans.restore()
@@ -137,7 +137,7 @@ struct SettingsView: View {
             }
             .disabled(plans.isWorking)
         } header: {
-            Text("돈꼬마트 Plus · Pro")
+            Text(LeeoTipText.planSection)
         } footer: {
             if plans.isLegacy {
                 Text("모든 기능이 무료일 때부터 써 주셔서 Pro를 그대로 드려요.")
