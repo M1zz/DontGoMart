@@ -43,7 +43,7 @@ struct PaywallView: View {
                     if let message = plans.failureMessage, !plans.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color("OrangeText"))
                     }
                     legal
                 }

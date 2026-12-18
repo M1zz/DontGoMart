@@ -467,7 +467,7 @@ struct ClosedDaysView: View {
             } else if hasClosedMart {
                 Text("일부만 휴무예요")
                     .font(.title2.bold())
-                    .foregroundColor(.orange)
+                    .foregroundColor(Color("OrangeText"))
                 Text(todayClosedMarts.map { $0.type.displayName }.joined(separator: ", "))
                     .font(.subheadline)
                     .foregroundColor(.secondary)
