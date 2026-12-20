@@ -43,6 +43,7 @@
 		9C2035782F2AE56D00AF1279 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9C2035732F2AE56D00AF1279 /* Localizable.xcstrings */; };
 		9C2035802F2AE5A000AF1279 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9C2035812F2AE5A000AF1279 /* InfoPlist.xcstrings */; };
 		9C40A1022F2B1A0100AF1279 /* UsageReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C40A1012F2B1A0100AF1279 /* UsageReporter.swift */; };
+		A6E909C2617C191A818425D2 /* ClosureChanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D55CD01B0869346050A283 /* ClosureChanges.swift */; };
 		ACC622259B384B5B599909CC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F6F0C947863489587BF33A4C /* PrivacyInfo.xcprivacy */; };
 		AEAF6767F1F6414DB8284EF1 /* CustomMartManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E2B177256F4A4897EC2274 /* CustomMartManager.swift */; };
 		AED7BB247263EE03E9181B58 /* DontGoMartSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18486640C96835BB82BFD493 /* DontGoMartSpec.swift */; };
@@ -152,6 +153,7 @@
 		58D40AD22CDF8E15008C6458 /* MartClosedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MartClosedData.swift; sourceTree = "<group>"; };
 		58D40AD42CDF8E68008C6458 /* DateValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateValue.swift; sourceTree = "<group>"; };
 		58D40AD62CDF9130008C6458 /* Calendar+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Calendar+Ext.swift"; sourceTree = "<group>"; };
+		60D55CD01B0869346050A283 /* ClosureChanges.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClosureChanges.swift; sourceTree = "<group>"; };
 		7913EF8772686C3F70F23AE8 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		88F6FEDA032C4E719A0B32FB /* OperationStatusManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperationStatusManager.swift; sourceTree = "<group>"; };
 		9C2035732F2AE56D00AF1279 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -251,6 +253,7 @@
 				C3F7E7332D2CACF5003B7762 /* WidgetManager.swift */,
 				9C2035782F2AE58000AF1279 /* ReviewManager.swift */,
 				B4E16E2EF810B6081976BEDE /* ClosedDayIntents.swift */,
+				60D55CD01B0869346050A283 /* ClosureChanges.swift */,
 			);
 			path = Manager;
 			sourceTree = "<group>";
@@ -639,6 +642,7 @@
 				AED7BB247263EE03E9181B58 /* DontGoMartSpec.swift in Sources */,
 				F296107E67395B3895BEAAE7 /* DontGoMartRoadmap.swift in Sources */,
 				DAD045502EDFBF7FF16074C6 /* ClosedDayIntents.swift in Sources */,
+				A6E909C2617C191A818425D2 /* ClosureChanges.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1047,7 +1051,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

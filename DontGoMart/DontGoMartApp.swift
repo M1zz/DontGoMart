@@ -55,12 +55,19 @@ struct DontGoMartApp: App {
                 // 산 칸을 영수증으로 다시 읽는다 — 다른 기기에서 산 것 · 구독 만료 · 환불 (켤 때는 ClosedDaysView 가 읽는다)
                 Task { await PlanManager.shared.refresh() }
             }
+            // 갑자기 바뀐 휴무일을 받아 온다. 뒤에 있는 동안에도 하루 한두 번 (→ ClosureChanges.swift)
+            if newPhase == .active { Task { await ClosureChanges.refresh() } }
+            if newPhase == .background { ClosureChanges.schedule() }
             // 단골 식당 Spotlight 색인을 지금 목록에 맞춘다
             if newPhase == .active || newPhase == .background {
                 Task { await RestaurantQuery.reindex() }
                 // Siri 가 마트 이름(나만의 마트 포함)을 알아듣게 한다
                 DontGoMartShortcuts.updateAppShortcutParameters()
             }
+        }
+        .backgroundTask(.appRefresh(ClosureChanges.taskIdentifier)) {
+            ClosureChanges.schedule()
+            await ClosureChanges.refresh()
         }
     }
 
@@ -134,6 +141,9 @@ struct DontGoMartApp: App {
 
         // 설날/추석 공휴일
         tasks.append(contentsOf: generateHolidayTasks(forYear: currentYear))
+
+        // 갑자기 바뀐 휴무일 (→ ClosureChanges.swift)
+        tasks = ClosureChanges.apply(ClosureChanges.saved ?? [], to: tasks)
 
         // 커스텀 마트
         CustomMartManager.shared.loadCustomMarts()
