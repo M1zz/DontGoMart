@@ -30,7 +30,7 @@ Smoother and more reliable overall
 オレンジ色の文字が見やすくなりました
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Сразу сообщим, если выходные дни изменятся
 Оранжевый текст стал читаемее
@@ -48,25 +48,25 @@ Smoother and more reliable overall
 橘色文字更清楚了
 整體更穩定、更流暢
 
-### App Store (es)
+### App Store (Spanish)
 
 Te avisamos al momento si cambian los cierres
 El texto naranja se lee mejor
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Sofort Bescheid, wenn sich Schließtage ändern
 Orange Schrift ist besser lesbar
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Soyez prévenu dès qu'un jour de fermeture change
 Le texte orange se lit mieux
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Avviso immediato se cambiano i giorni di chiusura
 Il testo arancione si legge meglio
@@ -78,79 +78,79 @@ Avisamos na hora se os dias fechados mudarem
 O texto laranja ficou mais legível
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 แจ้งทันทีเมื่อวันหยุดของห้างเปลี่ยน
 ตัวอักษรสีส้มอ่านง่ายขึ้น
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Báo ngay khi ngày nghỉ của siêu thị thay đổi
 Chữ màu cam dễ đọc hơn
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Hned se dozvíte, když se změní zavírací dny
 Oranžový text je čitelnější
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Få besked straks når lukkedage ændres
 Orange tekst er lettere at læse
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Άμεση ειδοποίηση όταν αλλάζουν οι αργίες
 Το πορτοκαλί κείμενο διαβάζεται πιο εύκολα
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Saat heti tiedon, kun kiinniolopäivät muuttuvat
 Oranssi teksti on helpompi lukea
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Langsung diberi tahu saat hari tutup berubah
 Teks oranye lebih mudah dibaca
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Få beskjed straks når stengedager endres
 Oransje tekst er lettere å lese
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Meteen bericht als sluitingsdagen veranderen
 Oranje tekst is beter leesbaar
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Od razu damy znać o zmianie dni zamknięcia
 Pomarańczowy tekst jest czytelniejszy
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Få besked direkt när stängda dagar ändras
 Orange text är lättare att läsa
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Kapalı günler değişince hemen haber verir
 Turuncu yazılar daha okunaklı
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 نخبرك فورًا عند تغيّر أيام الإغلاق
 النص البرتقالي أوضح للقراءة
