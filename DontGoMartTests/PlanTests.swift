@@ -29,6 +29,16 @@ struct PlanTests {
         #expect(PlanProducts.entitlements.isDisjoint(with: SupporterManager.tipProductIDs))
     }
 
+    /// 선물 상품이 판매 · 권한 목록에 들어가면 선물을 산 사람 자신이 Pro 가 된다.
+    @Test func giftDoesNotUnlockTheBuyer() throws {
+        let config = try #require(DontGoMartSpec.paywall)
+        #expect(config.gifts.map(\.productID) == [PlanProducts.proGift])
+        #expect(config.gift?.grantsProductID == PlanProducts.proLifetime)
+        #expect(!config.productIDs.contains(PlanProducts.proGift))
+        #expect(!config.entitlementIDs.contains(PlanProducts.proGift))
+        #expect(PlanProducts.tier(owning: [PlanProducts.proGift], legacy: false) == .free)
+    }
+
     @Test func freeEraBuilds() {
         #expect(PlanProducts.isFreeEraBuild("1"))
         #expect(PlanProducts.isFreeEraBuild("8"))

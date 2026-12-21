@@ -43,5 +43,14 @@ enum DontGoMartSpec: LeeoAppSpec {
                              PlanFeature.moreRestaurants.rawValue: PlanLimits.restaurants],
                 proOnly: Set([PlanFeature.storyAndVideo, .moreWidgets, .lockScreenWidgets, .restaurantImport].map(\.rawValue))),
             // 위젯과 함께 읽는 통. 권한 캐시가 여기 적힌다.
-            cacheSuiteName: Utillity.appGroupId))
+            cacheSuiteName: Utillity.appGroupId,
+            // Pro 선물하기. 보내는 사람은 소모성 선물 상품을 사고, 받는 사람은 Pro 평생(옛 커피 상품)을 산 것과 같아진다.
+            // 선물 기록은 피드백과 같은 허브 컨테이너의 공개 DB 에 둔다(entitlements 에 이미 있다).
+            // ⚠️ 선물 상품은 productIDs · entitlementIDs 에 넣지 않는다. 넣으면 선물을 산 사람이 Pro 가 된다.
+            // 구독 선물은 구독이 심사를 통과한 뒤에 `moreGifts` 로 더한다.
+            gift: LeeoGiftConfig(
+                productID: PlanProducts.proGift,
+                grantsProductID: PlanProducts.proLifetime,
+                containerIdentifier: "iCloud.com.Ysoup.FeedbackHub"
+            )))
 }

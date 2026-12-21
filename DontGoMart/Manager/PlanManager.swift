@@ -38,6 +38,10 @@ enum PlanProducts {
     /// 연 구독 중인 사람만 보는 졸업가 Pro 평생(`LeeoGraduation`). 열면 Pro 평생과 같다.
     static let proGraduate = "com.leeo.DontGoMart.pro.graduate"
 
+    /// Pro 선물(소모성). 받는 사람은 `proLifetime` 을 산 것과 같아진다.
+    /// ⚠️ `sale` · `tierByProduct` 에 넣지 않는다. 넣으면 선물을 산 사람 자신이 Pro 가 된다.
+    static let proGift = "com.leeo.DontGoMart.gift.pro"
+
     /// 페이월이 불러올 상품, 화면 순서대로. 팁은 넣지 않는다(팁은 아무것도 열지 않는다).
     static let sale: [String] = [plusYearly, plusLifetime, proYearly, proLifetime, proUpgrade, proGraduate,
                                  plusWeekly, plusMonthly, proWeekly, proMonthly]
@@ -110,6 +114,9 @@ final class PlanManager: ObservableObject {
         }
         pull()
     }
+
+    /// Pro 선물하기 엔진. 화면은 이 엔진을 따로 관찰한다(`SettingsView` 의 `GiftRows`).
+    var gift: LeeoGiftStore? { store.gift }
 
     /// 이 기능을 지금 쓸 수 있는가. 개수가 걸린 것은 `current`(지금 개수)에 하나를 더해 본다.
     func allows(_ feature: PlanFeature, current: Int = 0) -> Bool {

@@ -151,6 +151,26 @@
       "productID" : "com.leeo.DontGoMart.pro.graduate",
       "referenceName" : "Pro Graduate",
       "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "26.99",
+      "familyShareable" : false,
+      "internalID" : "92BAF1BB-2589-498F-8D16-6D95304C9456",
+      "localizations" : [
+        {
+          "description" : "다른 사람에게 보내는 돈꼬마트 Pro 평생 선물",
+          "displayName" : "Pro 평생 선물",
+          "locale" : "ko"
+        },
+        {
+          "description" : "A gift of 돈꼬마트 Pro Lifetime for someone else.",
+          "displayName" : "Gift Pro Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.leeo.DontGoMart.gift.pro",
+      "referenceName" : "Gift Pro Lifetime",
+      "type" : "Consumable"
     }
   ],
   "settings" : {

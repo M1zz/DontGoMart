@@ -33,6 +33,7 @@ struct SettingsView: View {
     @State private var showingGraduation = false
     @State private var showingManageSubscriptions = false
     @State private var restoreMessage: String?
+    @State private var showingGiftSupport = false
 
     /// 개발자(마스터) 모드 — LeeoSupportSection 의 '버전' 행을 7번 탭하면 켜진다.
     /// 켜져 있을 때만 접수된 피드백·사용 통계 진입점이 보인다. 키 이름은 LeeoKit 과 같아야 한다.
@@ -97,6 +98,12 @@ struct SettingsView: View {
                 }
             }
             .manageSubscriptionsSheet(isPresented: $showingManageSubscriptions)
+            // 선물이 안 되면 결제 번호 · 코드를 붙여 문의한다.
+            // LeeoFeedbackView 는 자기 NavigationStack 과 닫기 단추를 갖고 있다 — 감싸지 않는다.
+            .sheet(isPresented: $showingGiftSupport) {
+                LeeoFeedbackView<DontGoMartSpec>(initialType: .bug, extraInfo: plans.gift?.supportLines ?? [],
+                                                 initialCategory: .purchase)
+            }
             .alert(restoreMessage ?? "", isPresented: Binding(
                 get: { restoreMessage != nil },
                 set: { if !$0 { restoreMessage = nil } }
@@ -130,6 +137,10 @@ struct SettingsView: View {
             LeeoMemberCardRow<DontGoMartSpec>()
             // 응원(팁): 낸 사람에게는 줄에 후원자 배지가 선다. 상품을 못 불러오면 줄이 서지 않는다.
             LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
+            // Pro 선물 보내기 · 받은 코드 넣기: 선물 상품이 와야 선다
+            if let gift = plans.gift {
+                GiftRows(gift: gift, isPro: plans.tier == .pro, onContactSupport: { showingGiftSupport = true })
+            }
             Button(Utillity.restorePurchases) {
                 Task {
                     restoreMessage = await plans.restore()
@@ -477,5 +488,39 @@ struct NotificationPermissionAlert: View {
             } message: {
                 Text("휴무일 알림을 받으려면 설정에서 알림 권한을 허용해주세요.")
             }
+    }
+}
+
+// MARK: - 선물
+
+/// 요금제 칸 안, 응원 줄 아래의 **선물** 줄. Pro 를 다른 사람에게 보내고(보내는 사람은 소모성 선물 상품을 산다),
+/// 받은 코드는 여기서 넣는다. 받는 사람은 Pro 평생을 산 것과 같아진다(`DontGoMartSpec.monetization`).
+///
+/// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 단, 이미 결제했거나 주고받은 선물이 있는 사람에게는 늘 보인다.
+/// ⚠️ 문구는 LeeoKit 카탈로그에 있다(`LeeoGiftText`).
+/// ⚠️ 엔진(`LeeoGiftStore`)은 따로 관찰한다. 상품은 앱이 뜬 뒤에 오는데 `PlanManager` 는 그 변화를 알리지 않는다.
+private struct GiftRows: View {
+    @ObservedObject var gift: LeeoGiftStore
+    let isPro: Bool
+    let onContactSupport: () -> Void
+
+    var body: some View {
+        let sends = gift.isAvailable || gift.pendingCount > 0 || !gift.sentGifts.isEmpty
+        if sends {
+            NavigationLink {
+                LeeoGiftPickerView<DontGoMartSpec>(gifts: [gift], showsRedeemLink: false,
+                                                   onContactSupport: onContactSupport)
+            } label: {
+                Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
+            }
+        }
+        // 이미 Pro 인 사람은 받을 것이 없다. 받은 적이 있으면 그 기록을 볼 수 있게만 남긴다.
+        if (sends || gift.redeemed != nil) && (!isPro || gift.redeemed != nil) {
+            NavigationLink {
+                LeeoGiftRedeemView<DontGoMartSpec>(gift: gift, onContactSupport: onContactSupport)
+            } label: {
+                Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
+            }
+        }
     }
 }
