@@ -38,6 +38,8 @@ struct DontGoMartApp: App {
                         AppUsage.logOnboarding(skipped: skipped)
                         hasSeenOnboarding = true
                     }
+                    // 화면을 갈아 끼우는 온보딩은 LeeoKit 이 알아채지 못한다 — 이번 실행에는 리뷰 · 응원 같은 물음을 띄우지 않는다.
+                    .onAppear { LeeoPromptStage.shared.quietAsks() }
                 }
             }
             // 아랍어: 오른쪽에서 왼쪽, 양력, 숫자 0~9

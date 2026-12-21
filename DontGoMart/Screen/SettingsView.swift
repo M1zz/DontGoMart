@@ -126,6 +126,8 @@ struct SettingsView: View {
                     }
                 }
             }
+            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<DontGoMartSpec>()
             // 응원(팁): 낸 사람에게는 줄에 후원자 배지가 선다. 상품을 못 불러오면 줄이 서지 않는다.
             LeeoTipJarLink<DontGoMartSpec>(tipJar: DontGoMartTips.jar, systemImage: "cup.and.saucer.fill")
             Button(Utillity.restorePurchases) {
