@@ -118,16 +118,16 @@ struct PaywallView: View {
     private var rows: [Row] {[
         Row(title: String(localized: "마트 의무휴업일 · 오늘 영업 여부"), cells: [.yes, .yes, .yes]),
         Row(title: String(localized: "달력 · 휴무 알림 · 배너"), cells: [.yes, .yes, .yes]),
-        Row(title: String(localized: "나만의 마트"), cells: [.count(PlanLimits.customMarts), .unlimited, .unlimited],
+        Row(title: PlanFeature.moreMarts.title, cells: [.count(PlanLimits.customMarts), .unlimited, .unlimited],
             feature: .moreMarts),
-        Row(title: String(localized: "단골 식당 · 7일 휴무 카드"), cells: [.count(PlanLimits.restaurants), .unlimited, .unlimited],
+        Row(title: PlanFeature.moreRestaurants.title, cells: [.count(PlanLimits.restaurants), .unlimited, .unlimited],
             feature: .moreRestaurants),
         Row(title: String(localized: "공유 카드 (게시물)"), cells: [.yes, .yes, .yes]),
-        Row(title: String(localized: "스토리 규격 · 동영상 공유"), cells: [.no, .yes, .yes], feature: .storyAndVideo),
+        Row(title: PlanFeature.storyAndVideo.title, cells: [.no, .yes, .yes], feature: .storyAndVideo),
         Row(title: String(localized: "가까운 휴무일 위젯"), cells: [.yes, .yes, .yes]),
-        Row(title: String(localized: "추가 홈 위젯 3종"), cells: [.no, .no, .yes], feature: .moreWidgets),
-        Row(title: String(localized: "잠금화면 위젯"), cells: [.no, .no, .yes], feature: .lockScreenWidgets),
-        Row(title: String(localized: "식당 휴무 자동 가져오기"), cells: [.no, .no, .yes], feature: .restaurantImport),
+        Row(title: PlanFeature.moreWidgets.title, cells: [.no, .no, .yes], feature: .moreWidgets),
+        Row(title: PlanFeature.lockScreenWidgets.title, cells: [.no, .no, .yes], feature: .lockScreenWidgets),
+        Row(title: PlanFeature.restaurantImport.title, cells: [.no, .no, .yes], feature: .restaurantImport),
     ]}
 
     private let columns = [PlanTier.free, .plus, .pro]
@@ -468,5 +468,43 @@ struct PlusInviteCard: View {
             .background(RoundedRectangle(cornerRadius: 16).fill(Color(.systemGray6)))
             .paywall(for: nil, isPresented: $showingPaywall)
         }
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension PlanFeature {
+    /// 페이월 비교표와 회원 카드 화면이 함께 읽는 이름.
+    var title: String {
+        switch self {
+        case .moreMarts: String(localized: "나만의 마트")
+        case .moreRestaurants: String(localized: "단골 식당 · 7일 휴무 카드")
+        case .storyAndVideo: String(localized: "스토리 규격 · 동영상 공유")
+        case .moreWidgets: String(localized: "추가 홈 위젯 3종")
+        case .lockScreenWidgets: String(localized: "잠금화면 위젯")
+        case .restaurantImport: String(localized: "식당 휴무 자동 가져오기")
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .moreMarts: "cart"
+        case .moreRestaurants: "fork.knife"
+        case .storyAndVideo: "play.rectangle"
+        case .moreWidgets: "rectangle.3.group"
+        case .lockScreenWidgets: "lock.iphone"
+        case .restaurantImport: "text.viewfinder"
+        }
+    }
+}
+
+extension PlanTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: PlanFeature.allCases.filter { $0.tier <= self }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.title) })
     }
 }
