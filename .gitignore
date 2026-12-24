@@ -4,3 +4,7 @@
 
 # 빌드·배포 산출물 (DeployBar 아카이브 포함)
 build/
+xcuserdata/
+DerivedData/
+__pycache__/
+*.xcresult
