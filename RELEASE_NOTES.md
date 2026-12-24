@@ -4,6 +4,133 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 `### 앱스토어 (언어)` 절만 스토어로 나가고, `### 개발 메모` 절은 나가지 않는다.
 확인: `DeployBar --reponotes 돈꼬마트 2.0.9`
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+설정에서 친구에게 Pro를 선물할 수 있어요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+Gift Pro to a friend from Settings
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+Gift Pro to a friend from Settings
+Plus and Pro members get a card in Settings
+
+### App Store (ja)
+
+設定から友だちにProを贈れます
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (Russian)
+
+Подарите Pro другу прямо из настроек
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (zh-Hans)
+
+可在设置中把 Pro 送给朋友
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+可在設定中把 Pro 送給朋友
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (Spanish)
+
+Regala Pro a un amigo desde Ajustes
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Verschenke Pro direkt in den Einstellungen
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Offrez Pro à un ami depuis les réglages
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Regala Pro a un amico dalle Impostazioni
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+Dê o Pro de presente a um amigo nos Ajustes
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+มอบ Pro เป็นของขวัญให้เพื่อนได้ในการตั้งค่า
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Tặng Pro cho bạn bè ngay trong Cài đặt
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+Darujte Pro příteli přímo v Nastavení
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Giv Pro i gave til en ven fra Indstillinger
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Χάρισε το Pro σε φίλο από τις Ρυθμίσεις
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Anna Pro lahjaksi ystävälle asetuksista
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Hadiahkan Pro ke teman dari Pengaturan
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Gi Pro i gave til en venn fra Innstillinger
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Geef Pro cadeau aan een vriend via Instellingen
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+Podaruj Pro znajomemu prosto z Ustawień
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Ge bort Pro till en vän från Inställningar
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Ayarlar'dan bir arkadaşınıza Pro hediye edin
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic)
+
+أهدِ Pro لصديق من الإعدادات
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
