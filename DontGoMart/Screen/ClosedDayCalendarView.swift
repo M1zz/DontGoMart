@@ -212,11 +212,7 @@ struct ClosedDayCalendarView: View {
 
     private func cellAccessibilityTraits(for value: DateValue) -> AccessibilityTraits {
         guard value.day != -1 else { return [] }
-        var traits: AccessibilityTraits = .isButton
-        if isSameDay(value.date, currentDate) {
-            traits.insert(.isSelected)
-        }
-        return traits
+        return isSameDay(value.date, currentDate) ? [.isButton, .isSelected] : .isButton
     }
 
     private func isSameDay(_ d1: Date, _ d2: Date) -> Bool {
