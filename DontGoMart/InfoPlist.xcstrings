@@ -317,7 +317,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Needed to save closing-day card photos and videos to your library."
+            "value" : "Needed to save closed day card photos and videos to your library."
           }
         },
         "ko" : {
@@ -335,7 +335,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Needed to save closing-day card photos and videos to your library."
+            "value" : "Needed to save closed day card photos and videos to your library."
           }
         },
         "ru" : {
@@ -365,7 +365,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wird benötigt, um Fotos und Videos der Schließkarten in deiner Mediathek zu sichern."
+            "value" : "Wird benötigt, um Fotos und Videos der Schließtag-Karten in deiner Mediathek zu sichern."
           }
         },
         "fr" : {
@@ -395,13 +395,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần để lưu ảnh và video của thẻ thông báo đóng cửa vào thư viện ảnh."
+            "value" : "Cần để lưu ảnh và video của thẻ báo ngày đóng cửa vào thư viện ảnh."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potřebné k uložení fotek a videí karet o zavření do vaší knihovny."
+            "value" : "Potřebné k uložení fotek a videí karet zavíracích dnů do vaší knihovny."
           }
         },
         "da" : {
@@ -413,13 +413,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρειάζεται για την αποθήκευση φωτογραφιών και βίντεο των καρτών κλεισίματος στη βιβλιοθήκη σας."
+            "value" : "Χρειάζεται για την αποθήκευση φωτογραφιών και βίντεο των καρτών ημέρας κλεισίματος στη βιβλιοθήκη σας."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarvitaan sulkemiskorttien kuvien ja videoiden tallentamiseen kirjastoosi."
+            "value" : "Tarvitaan sulkupäiväkorttien kuvien ja videoiden tallentamiseen kirjastoosi."
           }
         },
         "id" : {
@@ -455,7 +455,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kapanış kartlarının fotoğraf ve videolarını kitaplığına kaydetmek için gerekir."
+            "value" : "Kapalı gün kartlarının fotoğraf ve videolarını kitaplığına kaydetmek için gerekir."
           }
         },
         "ar" : {
