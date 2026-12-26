@@ -39,7 +39,7 @@ extension DontGoMartSpec {
         .init(id: "a11y.keyboard", status: .planned,
               title: NSLocalizedString("키보드로 조작하기", comment: "Roadmap item: a11y.keyboard"),
               detail: NSLocalizedString("아이패드에서 키보드만으로 마트를 고르고 달력을 넘겨요.", comment: "Roadmap item detail: a11y.keyboard")),
-        .init(id: "lang.more", status: .planned,
+        .init(id: "lang.more", status: .shipped("2.0.8"),
               title: NSLocalizedString("더 많은 언어", comment: "Roadmap item: lang.more"),
               detail: NSLocalizedString("더 많은 나라 말로 앱을 쓸 수 있게 해요.", comment: "Roadmap item detail: lang.more")),
         .init(id: "onboarding", status: .shipped("2026.49.1"),

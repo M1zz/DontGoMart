@@ -355,6 +355,7 @@ struct DontGoMartShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: MartOpenIntent(),
             phrases: [
+                "Is the mart open today in \(.applicationName)",
                 "Is \(\.$mart) open in \(.applicationName)",
                 "Is the mart open \(\.$day) in \(.applicationName)",
                 "Check if the mart is open with \(.applicationName)"
@@ -364,13 +365,13 @@ struct DontGoMartShortcuts: AppShortcutsProvider {
         )
         AppShortcut(
             intent: NextClosedDayIntent(),
-            phrases: ["Next closed day in \(.applicationName)", "When is the mart closed with \(.applicationName)"],
+            phrases: ["What’s the next day the mart is closed in \(.applicationName)", "Next closed day in \(.applicationName)", "When is the mart closed with \(.applicationName)"],
             shortTitle: "Next Closed Day",
             systemImageName: "calendar.badge.exclamationmark"
         )
         AppShortcut(
             intent: SundayOpenIntent(),
-            phrases: ["Is the mart open this Sunday in \(.applicationName)", "\(.applicationName) this Sunday"],
+            phrases: ["Will the mart be open on Sunday in \(.applicationName)", "Is the mart open this Sunday in \(.applicationName)", "\(.applicationName) this Sunday"],
             shortTitle: "This Sunday",
             systemImageName: "cart"
         )

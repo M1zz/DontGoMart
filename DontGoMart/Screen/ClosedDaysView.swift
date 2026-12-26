@@ -637,7 +637,7 @@ struct ClosedDaysView: View {
         let names = next.marts.map { $0.type.displayName }.joined(separator: ", ")
         return Announcement(
             id: "closing-\(dayKey)",
-            title: String(format: String(localized: "%@ 휴무예요", defaultValue: "Closed %@"),
+            title: String(format: String(localized: "%@ 휴무예요", defaultValue: "Closed: %@"),
                           relativeDayPhrase(date: next.date, days: next.days)),
             message: String(format: String(localized: "%1$@ · %2$@ — 장보기는 미리 하세요",
                                            defaultValue: "%1$@ · %2$@ — shop ahead of time"),
@@ -730,7 +730,7 @@ struct ClosedDaysView: View {
                 guard let date = calendar.date(byAdding: .day, value: offset, to: today) else { break }
                 if !isClosed(date) {
                     let days = calendar.dateComponents([.day], from: today, to: date).day ?? offset
-                    return String(format: String(localized: "%@부터 다시 문을 열어요", defaultValue: "Open again %@"),
+                    return String(format: String(localized: "%@부터 다시 문을 열어요", defaultValue: "Open again: %@"),
                                   relativeDayPhrase(date: date, days: days))
                 }
             }
@@ -747,7 +747,7 @@ struct ClosedDaysView: View {
         case 2: return String(localized: "장보기는 모레까지 끝내세요", defaultValue: "Finish shopping within 2 days")
         default: break
         }
-        return String(format: String(localized: "장보기는 %@까지 끝내세요", defaultValue: "Finish shopping by %@"),
+        return String(format: String(localized: "장보기는 %@까지 끝내세요", defaultValue: "Last day to shop: %@"),
                       relativeDayPhrase(date: dayBefore, days: days))
     }
 
