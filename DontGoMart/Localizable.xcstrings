@@ -924,7 +924,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Closed %@"
+            "value" : "Closed: %@"
           }
         },
         "ko" : {
@@ -942,7 +942,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Closed %@"
+            "value" : "Closed: %@"
           }
         },
         "ru" : {
@@ -61756,7 +61756,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open again %@"
+            "value" : "Open again: %@"
           }
         },
         "ko" : {
@@ -61774,7 +61774,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open again %@"
+            "value" : "Open again: %@"
           }
         },
         "ru" : {
@@ -61846,7 +61846,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åbner igen %@"
+            "value" : "Åbner igen: %@"
           }
         },
         "el" : {
@@ -61864,13 +61864,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka lagi %@"
+            "value" : "Buka lagi: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åpner igjen %@"
+            "value" : "Åpner igjen: %@"
           }
         },
         "nl" : {
@@ -61888,7 +61888,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öppnar igen %@"
+            "value" : "Öppnar igen: %@"
           }
         },
         "tr" : {
@@ -61910,7 +61910,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Finish shopping by %@"
+            "value" : "Last day to shop: %@"
           }
         },
         "ko" : {
@@ -61928,7 +61928,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Finish shopping by %@"
+            "value" : "Last day to shop: %@"
           }
         },
         "ru" : {
@@ -61964,13 +61964,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Terminez vos courses au plus tard %@"
+            "value" : "Dernier jour pour vos courses : %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Finisci la spesa entro %@"
+            "value" : "Ultimo giorno per fare la spesa: %@"
           }
         },
         "pt-BR" : {
@@ -61988,7 +61988,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy mua sắm xong chậm nhất là %@"
+            "value" : "Ngày cuối để đi mua sắm: %@"
           }
         },
         "cs" : {
@@ -62000,7 +62000,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Køb ind senest %@"
+            "value" : "Sidste indkøbsdag: %@"
           }
         },
         "el" : {
@@ -62018,13 +62018,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selesaikan belanja paling lambat %@"
+            "value" : "Hari terakhir belanja: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Handle senest %@"
+            "value" : "Siste handledag: %@"
           }
         },
         "nl" : {
@@ -62042,7 +62042,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Handla klart senast %@"
+            "value" : "Sista dag att handla: %@"
           }
         },
         "tr" : {
