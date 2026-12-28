@@ -198,8 +198,12 @@ struct RestaurantListView: View {
                     }
                     .onMove(perform: manager.move)
                 } footer: {
-                    Text("위젯 '단골 식당 7일' 을 홈 화면에 추가하면 앱을 열지 않아도 보여요.")
-                        .font(.body)
+                    VStack(alignment: .leading, spacing: 8) {
+                        // 적기 전에 무료로 몇 곳까지인지 알 수 있게
+                        PlanLimitNote(feature: .moreRestaurants, count: manager.restaurants.count, limit: PlanLimits.restaurants)
+                        Text("위젯 '단골 식당 7일' 을 홈 화면에 추가하면 앱을 열지 않아도 보여요.")
+                            .font(.body)
+                    }
                 }
             }
             .navigationTitle("단골 식당")

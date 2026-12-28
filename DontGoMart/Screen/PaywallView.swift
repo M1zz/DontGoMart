@@ -17,6 +17,8 @@ import LeeoKit
 struct PaywallView: View {
     /// 어디서 들어왔는가. 그 기능의 칸을 위에 세우고 비교표의 그 줄을 짚는다. nil 이면 Plus 가 위.
     var highlight: PlanFeature?
+    /// 막힌 자리가 아닌 곳에서 열렸을 때 통계에 남길 이름 (설정 · 권유 카드 · 할인 배너).
+    var source = "settings"
 
     @ObservedObject private var plans = PlanManager.shared
     @Environment(\.dismiss) private var dismiss
@@ -63,7 +65,7 @@ struct PaywallView: View {
                 }
             }
             .task {
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? source))
                 await loadPlans()
             }
         }
@@ -80,6 +82,13 @@ struct PaywallView: View {
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            // 개수 한도에 막혀 왔으면 돈을 내지 않고 계속 쓰는 길도 적는다 (지우면 자리가 난다).
+            if highlight == .moreMarts || highlight == .moreRestaurants {
+                Text("한 곳을 지우면 무료로도 새로 넣을 수 있어요.")
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
     }
 
@@ -400,10 +409,34 @@ struct PaywallView: View {
 
 extension View {
     /// `isPresented` 가 켜지면 그 기능의 페이월을 낸다. 닫힌 뒤 `onDismiss` 로 하던 일을 마저 한다.
-    func paywall(for feature: PlanFeature?, isPresented: Binding<Bool>,
+    func paywall(for feature: PlanFeature?, isPresented: Binding<Bool>, source: String = "settings",
                  onDismiss: (() -> Void)? = nil) -> some View {
         sheet(isPresented: isPresented, onDismiss: onDismiss) {
-            PaywallView(highlight: feature)
+            PaywallView(highlight: feature, source: source)
+        }
+    }
+}
+
+/// 무료 한도가 걸린 목록 아래의 한 줄. 막히기 전에 몇 곳 남았는지 알고, 다 찼으면 지우면 된다는 것도 안다.
+/// 한도가 걸리지 않는 사람(그 칸을 가진 사람 · 아직 팔지 않는 기기)에게는 보이지 않는다.
+struct PlanLimitNote: View {
+    let feature: PlanFeature
+    let count: Int
+    let limit: Int
+
+    @ObservedObject private var plans = PlanManager.shared
+
+    var body: some View {
+        if plans.isSelling, plans.tier < feature.tier {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("무료 \(limit)곳 중 \(count)곳을 넣었어요.")
+                if count == limit {
+                    Text("한 곳을 지우면 무료로도 새로 넣을 수 있어요.")
+                }
+            }
+            .font(.body)
+            .foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
         }
     }
 }
@@ -466,7 +499,7 @@ struct PlusInviteCard: View {
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(RoundedRectangle(cornerRadius: 16).fill(Color(.systemGray6)))
-            .paywall(for: nil, isPresented: $showingPaywall)
+            .paywall(for: nil, isPresented: $showingPaywall, source: "invite")
         }
     }
 }
