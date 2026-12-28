@@ -4,6 +4,133 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 `### 앱스토어 (언어)` 절만 스토어로 나가고, `### 개발 메모` 절은 나가지 않는다.
 확인: `DeployBar --reponotes 돈꼬마트 2.0.9`
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+무료로 몇 곳까지 넣는지 미리 보여 드려요
+다 찼을 때 계속 쓰는 길도 알려 드려요
+
+### App Store (en)
+
+See how many free places you have left
+Get a free way to continue when full
+
+### App Store (en-GB)
+
+See how many free places you have left
+Get a free way to continue when full
+
+### App Store (ja)
+
+無料で登録できる件数を先に表示します
+上限のときの続け方もご案内します
+
+### App Store (Russian)
+
+Видно, сколько бесплатных мест осталось
+Подсказка, как продолжить при лимите
+
+### App Store (zh-Hans)
+
+提前显示免费还能添加几家
+满了时，也会告诉你如何继续使用
+
+### App Store (zh-Hant)
+
+提前顯示免費還能新增幾家
+滿了時，也會告訴你如何繼續使用
+
+### App Store (Spanish)
+
+Mira cuántos sitios gratis te quedan
+Cómo seguir gratis al llegar al límite
+
+### App Store (German)
+
+Sieh, wie viele Gratis-Plätze frei sind
+Tipp zum Weitermachen, wenn es voll ist
+
+### App Store (French)
+
+Voyez vos places gratuites restantes
+Une piste gratuite quand c’est plein
+
+### App Store (Italian)
+
+Vedi quanti posti gratuiti ti restano
+Come continuare gratis quando è pieno
+
+### App Store (pt-BR)
+
+Veja quantos lugares grátis ainda restam
+Como continuar grátis quando lotar
+
+### App Store (Thai)
+
+เห็นก่อนว่าเพิ่มฟรีได้อีกกี่แห่ง
+แนะนำวิธีใช้ต่อฟรีเมื่อเต็ม
+
+### App Store (Vietnamese)
+
+Xem trước còn bao nhiêu chỗ miễn phí
+Gợi ý cách dùng tiếp miễn phí khi đầy
+
+### App Store (Czech)
+
+Uvidíte, kolik míst zdarma zbývá
+Tip, jak pokračovat zdarma při zaplnění
+
+### App Store (Danish)
+
+Se, hvor mange gratis pladser du har
+En gratis vej videre, når der er fyldt
+
+### App Store (Greek)
+
+Δες πόσες δωρεάν θέσεις απομένουν
+Δωρεάν τρόπος να συνεχίσεις στο όριο
+
+### App Store (Finnish)
+
+Näet jäljellä olevat ilmaiset paikat
+Vinkki jatkamiseen, kun paikat on täynnä
+
+### App Store (Indonesian)
+
+Lihat sisa tempat gratis sebelum mengisi
+Cara lanjut gratis saat sudah penuh
+
+### App Store (Norwegian Bokmål)
+
+Se hvor mange gratis plasser du har
+Se en gratis vei videre når det er fullt
+
+### App Store (Dutch)
+
+Zie hoeveel gratis plekken je nog hebt
+Gratis verder als alles vol is
+
+### App Store (Polish)
+
+Zobacz, ile darmowych miejsc zostało
+Jak działać dalej za darmo przy limicie
+
+### App Store (Swedish)
+
+Se hur många gratisplatser du har kvar
+Se en gratis väg vidare när det är fullt
+
+### App Store (Turkish)
+
+Kaç ücretsiz yerin kaldığını önceden gör
+Dolunca ücretsiz devam etmenin yolu
+
+### App Store (Arabic)
+
+اعرف مسبقًا كم مكانًا مجانيًا بقي لك
+طريقة مجانية للمتابعة عند الامتلاء
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)

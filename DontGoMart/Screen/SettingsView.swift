@@ -316,6 +316,8 @@ struct SettingsView: View {
             }) {
                 Label("마트 추가", systemImage: "plus.circle.fill")
             }
+            // 저장을 누르기 전에 무료로 몇 곳까지인지 알 수 있게
+            PlanLimitNote(feature: .moreMarts, count: customMartManager.customMarts.count, limit: PlanLimits.customMarts)
 
             // 내가 넣은 가게 목록은 칸과 상관없이 언제나 글로 내보낸다
             if let storeList {
