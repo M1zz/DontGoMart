@@ -120,6 +120,8 @@ struct ClosedDaysView: View {
     private var mainNavigation: some View {
         NavigationStack {
             mainScrollView
+                // 피사계 심도: 설정 · 캘린더 · 공유 카드가 뜬 동안 홈이 뒤로 물러난다
+                .leeoDepth(isShowingSettings || isShowingCalendar || isShowingShareCard)
                 .navigationTitle("")
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {

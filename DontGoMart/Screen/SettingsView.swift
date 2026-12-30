@@ -63,6 +63,8 @@ struct SettingsView: View {
                     Text("지원")
                 }
             }
+            // 피사계 심도: 내 매장 편집 창이 뜬 동안 설정이 뒤로 물러난다
+            .leeoDepth(showingCustomMartEditor)
             .navigationTitle("설정")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
