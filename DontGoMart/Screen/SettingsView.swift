@@ -258,7 +258,7 @@ struct SettingsView: View {
         Section(header: Text("나만의 마트")) {
             if customMartManager.customMarts.isEmpty {
                 Text("자주 가는 마트의 휴무 패턴을 추가하세요")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundColor(.secondary)
             } else {
                 ForEach(customMartManager.customMarts) { mart in
@@ -281,9 +281,9 @@ struct SettingsView: View {
                                     .frame(width: 12, height: 12)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(mart.name)
-                                        .font(.subheadline)
+                                        .font(.body)
                                     Text(mart.patterns.map { $0.displayText }.joined(separator: ", "))
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundColor(.secondary)
                                 }
                             }
@@ -339,12 +339,12 @@ struct SettingsView: View {
         var lines: [String] = []
         if !marts.isEmpty {
             lines.append(String(localized: "나만의 마트"))
-            lines += marts.map { "· \($0.name) — " + $0.patterns.map(\.displayText).joined(separator: ", ") }
+            lines += marts.map { "· \($0.name): " + $0.patterns.map(\.displayText).joined(separator: ", ") }
         }
         if !restaurants.isEmpty {
             if !lines.isEmpty { lines.append("") }
             lines.append(String(localized: "단골 식당"))
-            lines += restaurants.map { "· \($0.name) — \($0.patternSummary)" }
+            lines += restaurants.map { "· \($0.name): \($0.patternSummary)" }
         }
         return lines.joined(separator: "\n")
     }

@@ -56,7 +56,7 @@ struct DayPageView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text(verbatim: page.today.formatted(.app.year().month(.wide)))
-                .font(.footnote.weight(.bold))
+                .font(.body.weight(.bold))
                 .kerning(1)
                 .padding(.bottom, 6)
                 .accessibilityHidden(true)
@@ -72,7 +72,7 @@ struct DayPageView: View {
 
             if !page.stores.isEmpty {
                 Text("2주 휴무 달력")
-                    .font(.footnote.weight(.bold))
+                    .font(.body.weight(.bold))
                     .padding(.top, 18)
                     .padding(.bottom, 6)
                     .accessibilityAddTraits(.isHeader)
@@ -107,7 +107,7 @@ struct DayPageView: View {
                     Text("매장을 선택해주세요")
                         .font(.title3.weight(.heavy))
                     Text("설정에서 추적할 매장을 고르세요")
-                        .font(.footnote)
+                        .font(.body)
                 } else if page.closedToday.isEmpty {
                     Text("오늘 영업해요")
                         .font(.title.weight(.heavy))
@@ -127,10 +127,10 @@ struct DayPageView: View {
             Text(page.allClosed ? "오늘 휴무예요" : "일부만 휴무예요")
                 .font(.title.weight(.heavy))
             Text(verbatim: page.closedToday.map(\.name).joined(separator: " · "))
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
             if let reopen = page.reopenText {
                 Text(verbatim: reopen)
-                    .font(.subheadline)
+                    .font(.body)
             }
         }
         .foregroundStyle(onRed)
@@ -148,16 +148,16 @@ struct DayPageView: View {
         if let next = page.next {
             HStack(alignment: .firstTextBaseline) {
                 Text("다음 휴무일")
-                    .font(.footnote.weight(.bold))
+                    .font(.body.weight(.bold))
                 Spacer(minLength: 8)
                 VStack(alignment: .trailing, spacing: 0) {
                     Text(verbatim: next.date.formatted(.app.month().day().weekday(.wide)))
                         .font(.title2.weight(.heavy))
                         .foregroundStyle(red)
                     if next.days == 1 {
-                        Text("내일").font(.subheadline.weight(.bold))
+                        Text("내일").font(.body.weight(.bold))
                     } else {
-                        Text("\(next.days)일 남음").font(.subheadline.weight(.bold))
+                        Text("\(next.days)일 남음").font(.body.weight(.bold))
                     }
                 }
                 .multilineTextAlignment(.trailing)
@@ -166,7 +166,7 @@ struct DayPageView: View {
             .accessibilityElement(children: .combine)
         } else if !page.hasNoSelection {
             Text("휴무일 정보가 없습니다")
-                .font(.subheadline)
+                .font(.body)
                 .padding(.vertical, 12)
         }
     }
@@ -181,12 +181,12 @@ struct DayPageView: View {
                 Spacer(minLength: 8)
                 if let next = store.nextClosed, !store.isClosedToday {
                     Text(verbatim: next.formatted(.app.month().day().weekday(.abbreviated)))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .accessibilityLabel(Text("다음 휴무일") + Text(verbatim: " ") + Text(verbatim: next.formatted(.app.month().day().weekday(.wide))))
                 }
                 Text(store.isClosedToday ? "휴무" : "영업")
-                    .font(.subheadline.weight(.heavy))
+                    .font(.body.weight(.heavy))
                     .foregroundStyle(store.isClosedToday ? onRed : ink)
                     .padding(.horizontal, store.isClosedToday ? 8 : 0)
                     .padding(.vertical, 2)
@@ -247,7 +247,7 @@ struct DayPageView: View {
     private func boxButton(_ title: LocalizedStringKey, hint: LocalizedStringKey, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Text(title)
-                .font(.subheadline.weight(.bold))
+                .font(.body.weight(.bold))
                 .foregroundStyle(ink)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: .infinity, minHeight: 48)

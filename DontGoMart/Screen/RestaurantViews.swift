@@ -487,7 +487,7 @@ struct RestaurantEditView: View {
         } else if result.isOpenEveryDay {
             importSucceeded = false
             importMessage = String(localized: "연중무휴로 나와 있어요. 쉬는 날이 없는 식당이에요.",
-                                   defaultValue: "Listed as open every day — no regular closed day.")
+                                   defaultValue: "Listed as open every day, no regular closed day.")
         } else {
             importSucceeded = false
             importMisses += 1

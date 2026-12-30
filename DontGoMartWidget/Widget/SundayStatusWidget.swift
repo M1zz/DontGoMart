@@ -106,19 +106,20 @@ struct SundayStatusHomeView: View {
     fileprivate let display: SundayDisplay
 
     var body: some View {
-        VStack(spacing: 6) {
+        // 글자가 본문 크기라 줄 사이를 좁히고 그림을 조금 줄여 네 줄이 칸에 들어가게 한다.
+        VStack(spacing: 2) {
             Text(sundayHeaderText)
-                .font(.caption)
+                .font(.body)
                 .fontWeight(.semibold)
                 .foregroundStyle(.white.opacity(0.9))
 
             Text(display.dateText)
-                .font(.subheadline)
+                .font(.body)
                 .fontWeight(.bold)
                 .foregroundStyle(.white)
 
             Text(display.emoji)
-                .font(.system(size: 44))
+                .font(.system(size: 34))
 
             Text(display.statusText)
                 .font(.title3)
@@ -163,15 +164,15 @@ struct SundayStatusAccessoryView: View {
                 Image(systemName: display.symbolName)
                     .font(.system(size: 26, weight: .bold))
                     .widgetAccentable()
+                // 잠금 화면 칸은 본문 크기 두 줄까지다. 날짜는 머리말("이번 주 일요일")이 말해 주므로 뺀다.
                 VStack(alignment: .leading, spacing: 1) {
                     Text(sundayHeaderText)
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
+                        .lineLimit(1)
                     Text(display.statusText)
                         .font(.headline)
-                    Text(display.dateText)
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
                 }
                 Spacer(minLength: 0)
             }

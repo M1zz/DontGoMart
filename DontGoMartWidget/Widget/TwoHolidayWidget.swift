@@ -29,24 +29,23 @@ struct TwoHolidayEntryView: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 3) {
             // 헤더: 마트 이름
             HStack(spacing: 4) {
                 Circle()
                     .fill(martColor)
                     .frame(width: 8, height: 8)
                 Text(entry.holidayText[0])
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.semibold)
                     .lineLimit(1)
-                    .minimumScaleFactor(0.7)
                     .foregroundColor(.secondary)
             }
 
-            Spacer(minLength: 2)
+            Spacer(minLength: 0)
 
             // 첫 번째 휴무일 (가까운 날짜) - 크게 표시
-            VStack(alignment: .leading, spacing: 4) {
+            VStack(alignment: .leading, spacing: 0) {
                 // D-day 크게
                 Text(entry.holidayText[2])
                     .font(.system(size: 32, weight: .heavy))
@@ -56,14 +55,13 @@ struct TwoHolidayEntryView: View {
 
                 // 날짜
                 Text(entry.holidayText[1])
-                    .font(.caption)
+                    .font(.body)
                     .fontWeight(.medium)
                     .lineLimit(1)
-                    .minimumScaleFactor(0.8)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
 
-            Spacer(minLength: 2)
+            Spacer(minLength: 0)
 
             // 구분선
             Rectangle()
@@ -71,19 +69,19 @@ struct TwoHolidayEntryView: View {
                 .frame(height: 1)
 
             // 두 번째 휴무일 (먼 날짜) - 작게 표시
-            HStack(spacing: 6) {
-                Text(entry.holidayText[4])
-                    .font(.subheadline)
-                    .fontWeight(.bold)
-                    .foregroundColor(.secondary)
+            // 남은 날과 날짜가 한 줄에 다 들어가지 않으면 날짜만 보인다.
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 6) {
+                    Text(entry.holidayText[4])
+                        .fontWeight(.bold)
+                    Text(entry.holidayText[3])
+                }
                 Text(entry.holidayText[3])
-                    .font(.caption2)
-                    .foregroundColor(.secondary)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.8)
             }
+            .font(.body)
+            .foregroundColor(.secondary)
+            .lineLimit(1)
         }
-        .padding(10)
         .containerBackground(for: .widget) {
             LinearGradient(
                 gradient: Gradient(colors: [

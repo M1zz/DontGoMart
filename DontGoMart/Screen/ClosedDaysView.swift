@@ -141,7 +141,7 @@ struct ClosedDaysView: View {
                                         .accessibilityHidden(true)
                                     if !isShareButtonCollapsed {
                                         Text("주변 사람에게 휴무소식 알려주기")
-                                            .font(.footnote.bold())
+                                            .font(.body.bold())
                                             .lineLimit(1)
                                             .minimumScaleFactor(0.75)
                                             .transition(.opacity.combined(with: .scale(scale: 0.6, anchor: .trailing)))
@@ -460,7 +460,7 @@ struct ClosedDaysView: View {
                     .font(.title2.bold())
                     .foregroundColor(.gray)
                 Text("설정에서 추적할 매장을 고르세요")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(.secondary)
             } else if allClosed {
                 Text("오늘 휴무예요")
@@ -471,7 +471,7 @@ struct ClosedDaysView: View {
                     .font(.title2.bold())
                     .foregroundColor(Color("OrangeText"))
                 Text(todayClosedMarts.map { $0.type.displayName }.joined(separator: ", "))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(.secondary)
             } else {
                 Text("오늘 영업해요")
@@ -571,13 +571,13 @@ struct ClosedDaysView: View {
             // 달력 한 장 블록 (月 / 일 / 요일)
             VStack(spacing: 1) {
                 Text(monthText)
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundColor(.secondary)
                 Text("\(dayNumber)")
                     .font(.title.bold())
                     .foregroundColor(isSunday ? .red : .primary)
                 Text(weekdaySymbol)
-                    .font(.caption2.bold())
+                    .font(.body.bold())
                     .foregroundColor(isSunday ? .red : .secondary)
             }
             .frame(minWidth: dateBlockWidth, minHeight: dateBlockHeight)
@@ -589,7 +589,7 @@ struct ClosedDaysView: View {
             // 직관적 상대 표현 + 휴무 마트 목록 (색상으로 구분)
             VStack(alignment: .leading, spacing: 6) {
                 Text(relativeDayPhrase(date: date, days: days))
-                    .font(isNext ? .title3.bold() : .subheadline.bold())
+                    .font(isNext ? .title3.bold() : .body.bold())
                     .foregroundColor(isSoon ? Color("Pink") : .primary)
 
                 ForEach(marts) { mart in
@@ -598,7 +598,7 @@ struct ClosedDaysView: View {
                             .fill(mart.type.themeColor)
                             .frame(width: 8, height: 8)
                         Text(mart.type.displayName)
-                            .font(.subheadline.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundColor(.secondary)
                     }
                 }
@@ -641,8 +641,8 @@ struct ClosedDaysView: View {
             id: "closing-\(dayKey)",
             title: String(format: String(localized: "%@ 휴무예요", defaultValue: "Closed: %@"),
                           relativeDayPhrase(date: next.date, days: next.days)),
-            message: String(format: String(localized: "%1$@ · %2$@ — 장보기는 미리 하세요",
-                                           defaultValue: "%1$@ · %2$@ — shop ahead of time"),
+            message: String(format: String(localized: "%1$@ · %2$@: 장보기는 미리 하세요",
+                                           defaultValue: "%1$@ · %2$@: shop ahead of time"),
                             formattedCardDate(next.date), names)
         )
     }
@@ -797,8 +797,8 @@ struct ClosedDaysView: View {
                 let names = group.marts.map { $0.type.displayName }.joined(separator: ", ")
                 // 날짜는 "9월 13일" / "Sep 13" 처럼 로케일이 정하는 표기를 그대로 쓴다.
                 let dateText = group.date.formatted(.app.month().day())
-                lines.append("· " + String(format: String(localized: "%1$@ (%2$@) — %3$@ 휴무",
-                                                          defaultValue: "%1$@ (%2$@) — %3$@ closed"),
+                lines.append("· " + String(format: String(localized: "%1$@ (%2$@): %3$@ 휴무",
+                                                          defaultValue: "%1$@ (%2$@): %3$@ closed"),
                                            relativeDayPhrase(date: group.date, days: group.days),
                                            dateText, names))
             }

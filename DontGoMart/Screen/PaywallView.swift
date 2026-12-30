@@ -100,7 +100,7 @@ struct PaywallView: View {
         var text: String {
             switch self {
             case .yes: "✓"
-            case .no: "–"
+            case .no: "-"
             case .count(let n): String(format: String(localized: "%lld곳"), n)
             case .unlimited: String(localized: "무제한")
             }
