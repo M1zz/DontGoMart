@@ -430,6 +430,7 @@ struct PlanLimitNote: View {
         if plans.isSelling, plans.tier < feature.tier {
             VStack(alignment: .leading, spacing: 4) {
                 Text("무료 \(limit)곳 중 \(count)곳을 넣었어요.")
+                    .leeoRolling(count)
                 if count == limit {
                     Text("한 곳을 지우면 무료로도 새로 넣을 수 있어요.")
                 }
