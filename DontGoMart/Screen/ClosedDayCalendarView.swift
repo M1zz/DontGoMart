@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct ClosedDayCalendarView: View {
     @Binding var currentDate: Date
@@ -40,8 +41,10 @@ struct ClosedDayCalendarView: View {
                 Text(yearMonth().year)
                     .font(.subheadline)
                     .foregroundColor(.secondary)
+                    .leeoRolling(currentMonth)
                 Text(yearMonth().month)
                     .font(.title.bold())
+                    .leeoRolling(currentMonth)
             }
 
             Spacer(minLength: 0)

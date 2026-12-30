@@ -386,6 +386,7 @@ struct SettingsView: View {
                     }) {
                         Text(String(format: "%02d:%02d", notificationHour, notificationMinute))
                             .foregroundColor(.blue)
+                            .leeoRolling(notificationHour * 60 + notificationMinute)
                     }
                 }
 

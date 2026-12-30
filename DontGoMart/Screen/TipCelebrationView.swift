@@ -29,8 +29,7 @@ struct TipCelebrationView: View {
 
     var body: some View {
         ZStack {
-            Color.black.opacity(0.35)
-                .ignoresSafeArea()
+            LeeoScrim()
 
             if showsConfetti {
                 ConfettiView()

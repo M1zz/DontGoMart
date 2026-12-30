@@ -7,6 +7,7 @@
 
 import SwiftUI
 import PhotosUI
+import LeeoKit
 
 // MARK: - 메인 카드: 오늘부터 7일, 쉬는 식당이 있는 날에 점
 
@@ -367,6 +368,8 @@ struct RestaurantEditView: View {
                 }
             }
             .padding(.vertical, 4)
+            // 가져오기가 끝났는데 휴무를 못 찾았으면 이 칸만 살짝 흔든다
+            .leeoShake(trigger: isImporting, when: !isImporting && !importSucceeded)
         } header: {
             HStack(spacing: 8) {
                 Text("빠르게 가져오기")
