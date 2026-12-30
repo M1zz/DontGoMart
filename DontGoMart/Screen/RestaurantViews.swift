@@ -249,6 +249,8 @@ struct RestaurantEditView: View {
     @State private var isImporting = false
     @State private var importMessage: String?
     @State private var importSucceeded = false
+    /// 휴무를 끝내 찾지 못한 횟수 — 가져오기 칸을 흔드는 신호. 연중무휴는 찾은 답이라 세지 않는다.
+    @State private var importMisses = 0
     @State private var isShowingPatternEditor = false
     /// 무료 수(`PlanLimits.restaurants`)를 넘겨 새 식당을 넣으려 할 때
     @State private var isShowingLimitPaywall = false
@@ -368,8 +370,8 @@ struct RestaurantEditView: View {
                 }
             }
             .padding(.vertical, 4)
-            // 가져오기가 끝났는데 휴무를 못 찾았으면 이 칸만 살짝 흔든다
-            .leeoShake(trigger: isImporting, when: !isImporting && !importSucceeded)
+            // 휴무를 못 찾았거나 사진을 못 불러왔으면 이 칸만 살짝 흔든다
+            .leeoShake(trigger: importMisses)
         } header: {
             HStack(spacing: 8) {
                 Text("빠르게 가져오기")
@@ -461,6 +463,7 @@ struct RestaurantEditView: View {
         guard let data = try? await item.loadTransferable(type: Data.self),
               let image = UIImage(data: data) else {
             importSucceeded = false
+            importMisses += 1
             importMessage = String(localized: "사진을 불러오지 못했어요", defaultValue: "Couldn't load the photo")
             return
         }
@@ -485,6 +488,7 @@ struct RestaurantEditView: View {
                                    defaultValue: "Listed as open every day — no regular closed day.")
         } else {
             importSucceeded = false
+            importMisses += 1
             importMessage = result.name.isEmpty
                 ? String(localized: "휴무 정보를 찾지 못했어요. 아래에서 직접 골라주세요.",
                          defaultValue: "Couldn't find closing info. Please pick the days below.")
