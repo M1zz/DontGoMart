@@ -160,22 +160,30 @@ struct SundayStatusAccessoryView: View {
             Label("\(sundayHeaderText) \(display.statusText)", systemImage: display.symbolName)
 
         default: // accessoryRectangular
-            HStack(spacing: 8) {
-                Image(systemName: display.symbolName)
-                    .font(.system(size: 26, weight: .bold))
-                    .widgetAccentable()
-                // 잠금 화면 칸은 본문 크기 두 줄까지다. 날짜는 머리말("이번 주 일요일")이 말해 주므로 뺀다.
-                VStack(alignment: .leading, spacing: 1) {
-                    Text(sundayHeaderText)
-                        .font(.body)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(1)
-                    Text(display.statusText)
-                        .font(.headline)
-                        .lineLimit(1)
+            // 상태 글("대형마트 의무휴업")이 심볼 옆에서 잘리면 심볼을 빼고 글을 온전히 보인다.
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) {
+                    Image(systemName: display.symbolName)
+                        .font(.system(size: 26, weight: .bold))
+                        .widgetAccentable()
+                    rectangularText
                 }
-                Spacer(minLength: 0)
+                rectangularText
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+
+    // 잠금 화면 칸은 본문 크기 두 줄까지다. 날짜는 머리말("이번 주 일요일")이 말해 주므로 뺀다.
+    private var rectangularText: some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(sundayHeaderText)
+                .font(.body)
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+            Text(display.statusText)
+                .font(.headline)
+                .lineLimit(1)
         }
     }
 }
