@@ -216,7 +216,7 @@ struct OnboardingView: View {
                     }
                     if case .normal(let branch) = mart {
                         Text(branch.regionName)
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -254,7 +254,7 @@ struct OnboardingView: View {
     private func howToRow(_ number: Int, _ text: LocalizedStringKey) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             Text(verbatim: "\(number)")
-                .font(.subheadline.bold())
+                .font(.body.bold())
                 .foregroundStyle(Color("OnPink"))
                 .frame(width: 26, height: 26)
                 .background(Circle().fill(Color("Pink")))
@@ -345,12 +345,12 @@ private struct NextClosedDayCard: View {
             if let next {
                 VStack(alignment: .leading, spacing: 4) {
                     Text("다음 휴무일")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(.secondary)
                     Text(next.date.formatted(.app.month().day().weekday(.wide)))
                         .font(.headline)
                     Text(next.names)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 Spacer(minLength: 8)

@@ -71,11 +71,11 @@ struct AnnouncementBanner: View {
             VStack(alignment: .leading, spacing: 2) {
                 if let title = announcement.title {
                     Text(title)
-                        .font(.subheadline.bold())
+                        .font(.body.bold())
                         .foregroundStyle(.primary)
                 }
                 Text(announcement.message)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(announcement.title == nil ? .primary : .secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -101,7 +101,7 @@ struct AnnouncementBanner: View {
     VStack {
         AnnouncementBanner(
             announcement: Announcement(id: "preview", title: "내일 휴무예요",
-                                       message: "12월 10일 (일) · 이마트 — 장보기는 미리 하세요"),
+                                       message: "12월 10일 (일) · 이마트: 장보기는 미리 하세요"),
             onDismiss: {},
             onTap: {}
         )

@@ -39,7 +39,7 @@ struct ClosedDayCalendarView: View {
         HStack(spacing: 16) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(yearMonth().year)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundColor(.secondary)
                     .leeoRolling(currentMonth)
                 Text(yearMonth().month)
@@ -176,7 +176,7 @@ struct ClosedDayCalendarView: View {
                             .font(.body.weight(.semibold))
                         Spacer()
                         Text("휴무")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundColor(.secondary)
                     }
                     .padding(.vertical, 10)

@@ -48,7 +48,7 @@ struct CustomMartEditView: View {
                             HStack {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(pattern.displayText)
-                                        .font(.subheadline)
+                                        .font(.body)
                                 }
                                 Spacer()
                                 Button(action: {
@@ -207,7 +207,7 @@ struct PatternEditorView: View {
                     .padding(.top)
 
                     Text(mode.guide)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundColor(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal)
@@ -225,10 +225,10 @@ struct PatternEditorView: View {
                     if let preview = previewText {
                         VStack(alignment: .leading, spacing: 8) {
                             Text("선택된 패턴")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundColor(.secondary)
                             Text(preview)
-                                .font(.subheadline)
+                                .font(.body)
                                 .fontWeight(.medium)
                                 .foregroundColor(.primary)
                         }
@@ -275,7 +275,7 @@ struct PatternEditorView: View {
                     else { weeklyWeekdays.insert(weekday) }
                 } label: {
                     Text(weekday.displayName)
-                        .font(.subheadline)
+                        .font(.body)
                         .fontWeight(.semibold)
                         .frame(maxWidth: .infinity)
                         .frame(height: 44)

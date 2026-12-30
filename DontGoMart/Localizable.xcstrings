@@ -2,157 +2,157 @@
   "sourceLanguage" : "ko",
   "strings" : {
     "" : {},
-    "%1$@ · %2$@ — 장보기는 미리 하세요" : {
+    "%1$@ · %2$@: 장보기는 미리 하세요" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — shop ahead of time"
+            "value" : "%1$@ · %2$@: shop ahead of time"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — 장보기는 미리 하세요"
+            "value" : "%1$@ · %2$@: 장보기는 미리 하세요"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — 買い物は早めに"
+            "value" : "%1$@ · %2$@：買い物は早めに"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — shop ahead of time"
+            "value" : "%1$@ · %2$@: shop ahead of time"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — закупитесь заранее"
+            "value" : "%1$@ · %2$@: закупитесь заранее"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — 购物请趁早"
+            "value" : "%1$@ · %2$@：购物请趁早"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — 採買請趁早"
+            "value" : "%1$@ · %2$@：採買請趁早"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — haz la compra con tiempo"
+            "value" : "%1$@ · %2$@: haz la compra con tiempo"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — rechtzeitig einkaufen"
+            "value" : "%1$@ · %2$@: rechtzeitig einkaufen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — faites vos courses à l’avance"
+            "value" : "%1$@ · %2$@: faites vos courses à l’avance"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — fai la spesa per tempo"
+            "value" : "%1$@ · %2$@: fai la spesa per tempo"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — faça as compras com antecedência"
+            "value" : "%1$@ · %2$@: faça as compras com antecedência"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — ซื้อของล่วงหน้าไว้นะ"
+            "value" : "%1$@ · %2$@: ซื้อของล่วงหน้าไว้นะ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — hãy đi mua sắm sớm"
+            "value" : "%1$@ · %2$@: hãy đi mua sắm sớm"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — nakupte s předstihem"
+            "value" : "%1$@ · %2$@: nakupte s předstihem"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — køb ind i god tid"
+            "value" : "%1$@ · %2$@: køb ind i god tid"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — κάντε τα ψώνια νωρίτερα"
+            "value" : "%1$@ · %2$@: κάντε τα ψώνια νωρίτερα"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — tee ostokset ajoissa"
+            "value" : "%1$@ · %2$@: tee ostokset ajoissa"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — belanja lebih awal"
+            "value" : "%1$@ · %2$@: belanja lebih awal"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — handle i god tid"
+            "value" : "%1$@ · %2$@: handle i god tid"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — doe op tijd boodschappen"
+            "value" : "%1$@ · %2$@: doe op tijd boodschappen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — zrób zakupy z wyprzedzeniem"
+            "value" : "%1$@ · %2$@: zrób zakupy z wyprzedzeniem"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — handla i god tid"
+            "value" : "%1$@ · %2$@: handla i god tid"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — alışverişi önceden yap"
+            "value" : "%1$@ · %2$@: alışverişi önceden yap"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ · %2$@ — تسوّق مبكرًا"
+            "value" : "%1$@ · %2$@: تسوّق مبكرًا"
           }
         }
       }
@@ -643,7 +643,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — выходной"
+            "value" : "%@: выходной"
           }
         },
         "zh-Hans" : {
@@ -745,7 +745,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — zamknięte"
+            "value" : "%@: zamknięte"
           }
         },
         "sv" : {
@@ -793,7 +793,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — выходной Pro"
+            "value" : "%@: выходной Pro"
           }
         },
         "zh-Hans" : {
@@ -948,7 +948,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — выходной"
+            "value" : "%@: выходной"
           }
         },
         "zh-Hans" : {
@@ -1050,7 +1050,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — zamknięte"
+            "value" : "%@: zamknięte"
           }
         },
         "sv" : {
@@ -1098,7 +1098,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — выходной!"
+            "value" : "%@: выходной!"
           }
         },
         "zh-Hans" : {
@@ -1200,7 +1200,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ — zamknięte!"
+            "value" : "%@: zamknięte!"
           }
         },
         "sv" : {
@@ -6659,7 +6659,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf dem iPad Märkte auswählen und im Kalender blättern – nur mit der Tastatur."
+            "value" : "Auf dem iPad Märkte auswählen und im Kalender blättern, nur mit der Tastatur."
           }
         },
         "fr" : {
@@ -12853,7 +12853,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jednorazowy zakup — wszystkie funkcje na zawsze"
+            "value" : "Jednorazowy zakup: wszystkie funkcje na zawsze"
           }
         },
         "sv" : {
@@ -13371,7 +13371,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Напоминания перед выходными — и никаких напрасных поездок"
+            "value" : "Напоминания перед выходными, и никаких напрасных поездок"
           }
         },
         "zh-Hans" : {
@@ -13395,7 +13395,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hinweise vor Schließtagen – nie wieder vergeblich hinfahren"
+            "value" : "Hinweise vor Schließtagen, nie wieder vergeblich hinfahren"
           }
         },
         "fr" : {
@@ -13991,7 +13991,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "☕ По цене чашки кофе — все функции навсегда"
+            "value" : "☕ По цене чашки кофе: все функции навсегда"
           }
         },
         "zh-Hans" : {
@@ -22306,7 +22306,7 @@
         }
       }
     },
-    "돈꼬마트 Pro - %@" : {
+    "돈꼬마트 Pro: %@" : {
       "comment" : "A button label that reads \"DontGoMart Pro\" followed by the price of the premium upgrade, and below it a description of the upgrade.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
@@ -22314,145 +22314,145 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DontGoMart Pro - %@"
+            "value" : "DontGoMart Pro: %@"
           }
         }
       }
@@ -25963,7 +25963,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перейдите на Pro — без ограничения по количеству покупок"
+            "value" : "Перейдите на Pro: без ограничения по количеству покупок"
           }
         },
         "zh-Hans" : {
@@ -45409,7 +45409,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Costco – běžné obchody"
+            "value" : "Costco: běžné obchody"
           }
         },
         "da" : {
@@ -45563,7 +45563,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Costco – běžné obchody"
+            "value" : "Costco: běžné obchody"
           }
         },
         "da" : {
@@ -45717,7 +45717,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Costco – běžné obchody"
+            "value" : "Costco: běžné obchody"
           }
         },
         "da" : {
@@ -46403,43 +46403,43 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regular - Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Regular: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "일반매장 - 양평점, 대전점, 양재점, \n상봉점, 부산점, 광명점, \n천안점, 의정부점, 공세점, \n송도점, 세종점, 하남점, \n김해점, 고척점"
+            "value" : "일반매장: 양평점, 대전점, 양재점, \n상봉점, 부산점, 광명점, \n천안점, 의정부점, 공세점, \n송도점, 세종점, 하남점, \n김해점, 고척점"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一般店舗 - 楊坪店、大田店、良才店、\n上鳳店、釜山店、光明店、\n天安店、議政府店、貢税店、\n松島店、世宗店、河南店、\n金海店、高尺店"
+            "value" : "一般店舗：楊坪店、大田店、良才店、\n上鳳店、釜山店、光明店、\n天安店、議政府店、貢税店、\n松島店、世宗店、河南店、\n金海店、高尺店"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regular - Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Regular: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обычные — Янпхён, Тэджон, Янчжэ, \nСанбон, Пусан, Кванмён, \nЧхонан, Ыйджонбу, Консе, \nСондо, Седжон, Ханам, \nКимхэ, Кочхок"
+            "value" : "Обычные: Янпхён, Тэджон, Янчжэ, \nСанбон, Пусан, Кванмён, \nЧхонан, Ыйджонбу, Консе, \nСондо, Седжон, Ханам, \nКимхэ, Кочхок"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "普通店 - 杨坪店、大田店、良才店、\n上凤店、釜山店、光明店、\n天安店、议政府店、贡税店、\n松岛店、世宗店、河南店、\n金海店、高尺店"
+            "value" : "普通店：杨坪店、大田店、良才店、\n上凤店、釜山店、光明店、\n天安店、议政府店、贡税店、\n松岛店、世宗店、河南店、\n金海店、高尺店"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一般店 - 楊坪店、大田店、良才店、\n上鳳店、釜山店、光明店、\n天安店、議政府店、貢稅店、\n松島店、世宗店、河南店、\n金海店、高尺店"
+            "value" : "一般店：楊坪店、大田店、良才店、\n上鳳店、釜山店、光明店、\n天安店、議政府店、貢稅店、\n松島店、世宗店、河南店、\n金海店、高尺店"
           }
         },
         "es" : {
@@ -46451,103 +46451,103 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normale Märkte – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Normale Märkte: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Standard – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Standard: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normali – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Normali: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comuns – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Comuns: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ทั่วไป – ยางพย็อง, แทจอน, ยังแจ, \nซังบง, ปูซาน, กวังมย็อง, \nช็อนัน, อุยจองบู, คงเซ, \nซงโด, เซจง, ฮานัม, \nคิมแฮ, โคช็อก"
+            "value" : "ทั่วไป: ยางพย็อง, แทจอน, ยังแจ, \nซังบง, ปูซาน, กวังมย็อง, \nช็อนัน, อุยจองบู, คงเซ, \nซงโด, เซจง, ฮานัม, \nคิมแฮ, โคช็อก"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thông thường – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Thông thường: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Běžné – Jangpjong, Tedžon, Jangdže, \nSangbong, Pusan, Kwangmjong, \nČchonan, Ujdžongbu, Kongse, \nSongdo, Sedžong, Hanam, \nKimhe, Kočchok"
+            "value" : "Běžné: Jangpjong, Tedžon, Jangdže, \nSangbong, Pusan, Kwangmjong, \nČchonan, Ujdžongbu, Kongse, \nSongdo, Sedžong, Hanam, \nKimhe, Kočchok"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Almindelige – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Almindelige: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κανονικά – Γιανγκπιόνγκ, Ντεγιεόν, Γιανγκτζέ, \nΣανγκμπόνγκ, Μπουσάν, Γκουανγκμιόνγκ, \nΤσεονάν, Ουιτζονγκμπού, Γκονγκσε, \nΣονγκντο, Σετζόνγκ, Χανάμ, \nΚιμχε, Κοτσόκ"
+            "value" : "Κανονικά: Γιανγκπιόνγκ, Ντεγιεόν, Γιανγκτζέ, \nΣανγκμπόνγκ, Μπουσάν, Γκουανγκμιόνγκ, \nΤσεονάν, Ουιτζονγκμπού, Γκονγκσε, \nΣονγκντο, Σετζόνγκ, Χανάμ, \nΚιμχε, Κοτσόκ"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tavalliset – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Tavalliset: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biasa – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Biasa: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanlige – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Vanlige: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gewone winkels – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Gewone winkels: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zwykłe – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Zwykłe: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vanliga – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Vanliga: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal – Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
+            "value" : "Normal: Yangpyeong, Daejeon, Yangjae, \nSangbong, Busan, Gwangmyeong, \nCheonan, Uijeongbu, Gongse, \nSongdo, Sejong, Hanam, \nGimhae, Gocheok"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الفروع العامة - يانغبيونغ، دايجون، يانغجاي، \nسانغبونغ، بوسان، غوانغميونغ، \nتشونان، أويجونغبو، غونغسي، \nسونغدو، سيجونغ، هانام، \nغيمهاي، غوتشوك"
+            "value" : "الفروع العامة: يانغبيونغ، دايجون، يانغجاي، \nسانغبونغ، بوسان، غوانغميونغ، \nتشونان، أويجونغبو، غونغسي، \nسونغدو، سيجونغ، هانام، \nغيمهاي، غوتشوك"
           }
         }
       }
@@ -56674,7 +56674,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listed as open every day — no regular closed day."
+            "value" : "Listed as open every day, no regular closed day."
           }
         },
         "ko" : {
@@ -56692,13 +56692,13 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listed as open every day — no regular closed day."
+            "value" : "Listed as open every day, no regular closed day."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Указано «без выходных» — у ресторана нет постоянного выходного дня."
+            "value" : "Указано «без выходных»: у ресторана нет постоянного выходного дня."
           }
         },
         "zh-Hans" : {
@@ -56722,7 +56722,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als täglich geöffnet eingetragen – kein fester Ruhetag."
+            "value" : "Als täglich geöffnet eingetragen, kein fester Ruhetag."
           }
         },
         "fr" : {
@@ -56740,7 +56740,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consta como aberto todos os dias — sem dia fixo de fechamento."
+            "value" : "Consta como aberto todos os dias, sem dia fixo de fechamento."
           }
         },
         "th" : {
@@ -56752,67 +56752,67 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Được ghi là mở cửa mỗi ngày — không có ngày nghỉ cố định."
+            "value" : "Được ghi là mở cửa mỗi ngày, không có ngày nghỉ cố định."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uvedeno jako otevřeno každý den — bez pravidelných zavíracích dnů."
+            "value" : "Uvedeno jako otevřeno každý den, bez pravidelných zavíracích dnů."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Står opført som åben hver dag — ingen fast lukkedag."
+            "value" : "Står opført som åben hver dag, ingen fast lukkedag."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναγράφεται ως ανοιχτό κάθε μέρα — χωρίς σταθερή ημέρα κλεισίματος."
+            "value" : "Αναγράφεται ως ανοιχτό κάθε μέρα, χωρίς σταθερή ημέρα κλεισίματος."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ilmoitettu olevan auki joka päivä — ei säännöllistä sulkupäivää."
+            "value" : "Ilmoitettu olevan auki joka päivä, ei säännöllistä sulkupäivää."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tercantum buka setiap hari — tidak ada hari libur tetap."
+            "value" : "Tercantum buka setiap hari, tidak ada hari libur tetap."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oppført som åpen hver dag — ingen fast stengedag."
+            "value" : "Oppført som åpen hver dag, ingen fast stengedag."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Staat vermeld als elke dag open — geen vaste sluitingsdag."
+            "value" : "Staat vermeld als elke dag open, geen vaste sluitingsdag."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Podano jako otwarte codziennie — bez stałego dnia zamknięcia."
+            "value" : "Podano jako otwarte codziennie, bez stałego dnia zamknięcia."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anges som öppen alla dagar — ingen fast stängningsdag."
+            "value" : "Anges som öppen alla dagar, ingen fast stängningsdag."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her gün açık olarak görünüyor — sabit kapalı günü yok."
+            "value" : "Her gün açık olarak görünüyor, sabit kapalı günü yok."
           }
         },
         "ar" : {
@@ -62675,156 +62675,156 @@
         }
       }
     },
-    "%1$@ (%2$@) — %3$@ 휴무" : {
+    "%1$@ (%2$@): %3$@ 휴무" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ closed"
+            "value" : "%1$@ (%2$@): %3$@ closed"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ closed"
+            "value" : "%1$@ (%2$@): %3$@ closed"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@（%2$@）— %3$@が休業"
+            "value" : "%1$@（%2$@）：%3$@が休業"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — выходной: %3$@"
+            "value" : "%1$@ (%2$@), выходной: %3$@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@（%2$@）— %3$@ 休业"
+            "value" : "%1$@（%2$@）：%3$@ 休业"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@（%2$@）— %3$@ 公休"
+            "value" : "%1$@（%2$@）：%3$@ 公休"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — cierra %3$@"
+            "value" : "%1$@ (%2$@): cierra %3$@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ geschlossen"
+            "value" : "%1$@ (%2$@): %3$@ geschlossen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — fermeture : %3$@"
+            "value" : "%1$@ (%2$@): fermeture : %3$@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — chiusura: %3$@"
+            "value" : "%1$@ (%2$@): chiusura: %3$@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ fechado"
+            "value" : "%1$@ (%2$@): %3$@ fechado"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ ปิด"
+            "value" : "%1$@ (%2$@): %3$@ ปิด"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ đóng cửa"
+            "value" : "%1$@ (%2$@): %3$@ đóng cửa"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — zavřeno: %3$@"
+            "value" : "%1$@ (%2$@): zavřeno: %3$@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ lukket"
+            "value" : "%1$@ (%2$@): %3$@ lukket"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — κλειστό: %3$@"
+            "value" : "%1$@ (%2$@): κλειστό: %3$@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ suljettu"
+            "value" : "%1$@ (%2$@): %3$@ suljettu"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ tutup"
+            "value" : "%1$@ (%2$@): %3$@ tutup"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ stengt"
+            "value" : "%1$@ (%2$@): %3$@ stengt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ gesloten"
+            "value" : "%1$@ (%2$@): %3$@ gesloten"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — zamknięte: %3$@"
+            "value" : "%1$@ (%2$@): zamknięte: %3$@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ stängt"
+            "value" : "%1$@ (%2$@): %3$@ stängt"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ kapalı"
+            "value" : "%1$@ (%2$@): %3$@ kapalı"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ مغلق"
+            "value" : "%1$@ (%2$@): %3$@ مغلق"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ (%2$@) — %3$@ 휴무"
+            "value" : "%1$@ (%2$@): %3$@ 휴무"
           }
         }
       }
@@ -62852,7 +62852,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выходные магазинов — заранее в DontGoMart."
+            "value" : "Выходные магазинов: заранее в DontGoMart."
           }
         },
         "zh-Hans" : {
@@ -62876,7 +62876,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schließtage von Märkten vorab prüfen – mit DontGoMart."
+            "value" : "Schließtage von Märkten vorab prüfen, mit DontGoMart."
           }
         },
         "fr" : {
@@ -64238,7 +64238,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите день недели — он будет выходным каждую неделю."
+            "value" : "Выберите день недели. Он будет выходным каждую неделю."
           }
         },
         "zh-Hans" : {
@@ -64262,7 +64262,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle einen Wochentag – er wiederholt sich jede Woche als Schließtag."
+            "value" : "Wähle einen Wochentag. Er wiederholt sich jede Woche als Schließtag."
           }
         },
         "fr" : {
@@ -64392,7 +64392,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите первый выходной — дальше он повторится каждые 2 недели. (Ровно через 14 дней, независимо от месяца.)"
+            "value" : "Выберите первый выходной. Дальше он повторится каждые 2 недели. (Ровно через 14 дней, независимо от месяца.)"
           }
         },
         "zh-Hans" : {
@@ -64416,7 +64416,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle den ersten Schließtag – ab dann wiederholt er sich alle 2 Wochen. (Immer 14 Tage Abstand, unabhängig vom Monat.)"
+            "value" : "Wähle den ersten Schließtag. Ab dann wiederholt er sich alle 2 Wochen. (Immer 14 Tage Abstand, unabhängig vom Monat.)"
           }
         },
         "fr" : {
@@ -65222,7 +65222,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upozornění v %2$@ – dnů předem: %1$lld a den předem."
+            "value" : "Upozornění v %2$@, dnů předem: %1$lld a den předem."
           }
         },
         "da" : {
@@ -65416,7 +65416,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upozornění v %2$@ – dnů předem: %1$lld."
+            "value" : "Upozornění v %2$@, dnů předem: %1$lld."
           }
         },
         "da" : {
@@ -69854,7 +69854,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Никаких напрасных поездок — и для всех магазинов рядом. Выберите годовую подписку или покупку навсегда."
+            "value" : "Никаких напрасных поездок, и для всех магазинов рядом. Выберите годовую подписку или покупку навсегда."
           }
         },
         "zh-Hans" : {
@@ -69878,7 +69878,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keine vergeblichen Fahrten mehr – auch für die Läden in deiner Nähe. Wähle Jahresabo oder Einmalkauf."
+            "value" : "Keine vergeblichen Fahrten mehr, auch für die Läden in deiner Nähe. Wähle Jahresabo oder Einmalkauf."
           }
         },
         "fr" : {
@@ -69920,7 +69920,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ikke flere spildte ture – heller ikke til butikkerne i nabolaget. Vælg årsabonnement eller livstidslicens."
+            "value" : "Ikke flere spildte ture, heller ikke til butikkerne i nabolaget. Vælg årsabonnement eller livstidslicens."
           }
         },
         "el" : {
@@ -69944,7 +69944,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingen flere bortkastede turer – heller ikke til butikkene i nabolaget. Velg årsabonnement eller livstidslisens."
+            "value" : "Ingen flere bortkastede turer, heller ikke til butikkene i nabolaget. Velg årsabonnement eller livstidslisens."
           }
         },
         "nl" : {
@@ -72342,7 +72342,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wissen, ohne die App zu öffnen – das Eintragen übernimmt sie"
+            "value" : "Wissen, ohne die App zu öffnen. Das Eintragen übernimmt sie"
           }
         },
         "fr" : {
@@ -73858,7 +73858,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы впервые оформляете годовую подписку, первый год оплачивается по сниженной цене, а затем продлевается по обычной. Управлять подпиской и отменить её можно в настройках учётной записи App Store. Покупка навсегда — это разовый платёж, а не подписка."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её минимум за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Если вы впервые оформляете годовую подписку, первый год оплачивается по сниженной цене, а затем продлевается по обычной. Управлять подпиской и отменить её можно в настройках учётной записи App Store. Покупка навсегда это разовый платёж, а не подписка."
           }
         },
         "zh-Hans" : {
@@ -75730,7 +75730,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du bist dabei, seit alles kostenlos war – deshalb gehört Pro dir."
+            "value" : "Du bist dabei, seit alles kostenlos war, deshalb gehört Pro dir."
           }
         },
         "fr" : {
@@ -75860,7 +75860,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поддержка — это просто благодарность, она не открывает функции. Отправлять можно сколько угодно раз."
+            "value" : "Поддержка это просто благодарность, она не открывает функции. Отправлять можно сколько угодно раз."
           }
         },
         "zh-Hans" : {
@@ -76634,7 +76634,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите магазин — и сразу увидите его ближайший выходной. Можно выбрать несколько."
+            "value" : "Выберите магазин, и сразу увидите его ближайший выходной. Можно выбрать несколько."
           }
         },
         "zh-Hans" : {
@@ -77099,7 +77099,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавьте виджет на экран «Домой» — ближайший выходной всегда будет перед глазами."
+            "value" : "Добавьте виджет на экран «Домой»: ближайший выходной всегда будет перед глазами."
           }
         },
         "zh-Hans" : {
@@ -77976,7 +77976,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przypomnimy kilka dni wcześniej, żeby nie jechać na darmo. Kiedy — zmienisz w Ustawieniach."
+            "value" : "Przypomnimy kilka dni wcześniej, żeby nie jechać na darmo. Porę zmienisz w Ustawieniach."
           }
         },
         "sv" : {
