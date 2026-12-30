@@ -435,7 +435,7 @@ struct PlanLimitNote: View {
                 }
             }
             .font(.body)
-            .foregroundStyle(.secondary)
+            // 색은 놓이는 자리가 정한다. 목록 꼬리말은 이미 옅은 글이라, 여기서 한 번 더 옅게 하면 옆 줄보다 흐려져 안 읽힌다.
             .fixedSize(horizontal: false, vertical: true)
         }
     }
