@@ -9,6 +9,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import UIKit
 
 // MARK: - 공유 카드 데이터
@@ -502,6 +503,8 @@ struct ShareCardSheet: View {
 
                 preview
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    // 옆으로 돌리기: 게시물 ↔ 스토리를 바꾸면 카드가 그쪽에서 들어온다
+                    .leeoPan(ShareFormat.allCases.firstIndex(of: format) ?? 0)
 
                 actions
             }

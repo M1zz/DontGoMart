@@ -207,6 +207,8 @@ struct RestaurantListView: View {
                     }
                 }
             }
+            // 피사계 심도: 식당을 더하거나 고치는 창이 뜬 동안 목록이 뒤로 물러난다
+            .leeoDepth(isShowingAdd || editing != nil)
             .navigationTitle("단골 식당")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

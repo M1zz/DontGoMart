@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct CustomMartEditView: View {
     @Environment(\.dismiss) var dismiss
@@ -212,15 +213,19 @@ struct PatternEditorView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal)
 
-                    switch mode {
-                    case .weekly:
-                        weekdaySelector
-                    case .biweekly:
-                        biweeklyEditor
-                    case .monthly:
-                        PatternGridView(selectedCells: $selectedCells)
-                            .padding(.horizontal)
+                    Group {
+                        switch mode {
+                        case .weekly:
+                            weekdaySelector
+                        case .biweekly:
+                            biweeklyEditor
+                        case .monthly:
+                            PatternGridView(selectedCells: $selectedCells)
+                                .padding(.horizontal)
+                        }
                     }
+                    // 옆으로 돌리기: 휴무 방식을 바꾸면 그 차례가 있는 쪽에서 들어온다
+                    .leeoPan(PatternMode.allCases.firstIndex(of: mode) ?? 0)
 
                     if let preview = previewText {
                         VStack(alignment: .leading, spacing: 8) {

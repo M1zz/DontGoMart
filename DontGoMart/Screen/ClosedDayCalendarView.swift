@@ -105,6 +105,8 @@ struct ClosedDayCalendarView: View {
             }
         }
         .padding(.horizontal)
+        // 옆으로 돌리기: 다음 달은 오른쪽에서, 이전 달은 왼쪽에서 들어온다
+        .leeoPan(currentMonth)
     }
 
     @ViewBuilder
