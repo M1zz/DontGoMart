@@ -4,6 +4,108 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 `### 앱스토어 (언어)` 절만 스토어로 나가고, `### 개발 메모` 절은 나가지 않는다.
 확인: `DeployBar --reponotes 돈꼬마트 2.0.9`
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+작던 글자를 키워 더 읽기 편해졌어요
+
+### App Store (Arabic)
+
+أصبحت النصوص الصغيرة أكبر وأوضح
+
+### App Store (en)
+
+Small text is now larger, easier to read
+
+### App Store (en-GB)
+
+Small text is now larger, easier to read
+
+### App Store (zh-Hans)
+
+放大了小号文字，阅读更轻松
+
+### App Store (zh-Hant)
+
+放大了較小的文字，閱讀更輕鬆
+
+### App Store (ja)
+
+小さかった文字を大きく読みやすくしました
+
+### App Store (Russian)
+
+Мелкий текст стал крупнее
+
+### App Store (Spanish)
+
+El texto pequeño ahora es más grande
+
+### App Store (German)
+
+Kleine Texte sind jetzt größer
+
+### App Store (French)
+
+Les petits textes sont plus grands
+
+### App Store (Italian)
+
+I testi piccoli ora sono più grandi
+
+### App Store (pt-BR)
+
+Os textos pequenos agora estão maiores
+
+### App Store (Thai)
+
+ขยายตัวหนังสือเล็กให้อ่านง่ายขึ้น
+
+### App Store (Vietnamese)
+
+Chữ nhỏ nay to và dễ đọc hơn
+
+### App Store (Czech)
+
+Malé texty jsou teď větší
+
+### App Store (Danish)
+
+Små tekster er nu større
+
+### App Store (Greek)
+
+Τα μικρά γράμματα έγιναν μεγαλύτερα
+
+### App Store (Finnish)
+
+Pienet tekstit ovat nyt suurempia
+
+### App Store (Indonesian)
+
+Teks kecil kini lebih besar
+
+### App Store (Norwegian Bokmål)
+
+Små tekster er nå større
+
+### App Store (Dutch)
+
+Kleine teksten zijn nu groter
+
+### App Store (Polish)
+
+Małe teksty są teraz większe
+
+### App Store (Swedish)
+
+Små texter är nu större
+
+### App Store (Turkish)
+
+Küçük yazılar artık daha büyük
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
