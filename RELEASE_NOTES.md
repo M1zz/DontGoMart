@@ -8,7 +8,9 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 
 ### 앱스토어 (한국어)
 
-작던 글자를 키워 더 읽기 편해졌어요
+잠금 화면에서 휴무 안내가 잘리지 않아요
+무료 한도 안내를 더 또렷하게 보여 드려요
+앱과 위젯의 글자가 더 커졌어요
 
 ### App Store (Arabic)
 
@@ -16,11 +18,15 @@ DeployBar 가 배포할 때 이 파일에서 '이 버전의 새로운 기능' �
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+Closing notices no longer cut off on Lock Screen
+Free limits are easier to read
+Larger text in the app and widgets
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+Closing notices no longer cut off on Lock Screen
+Free limits are easier to read
+Larger text in the app and widgets
 
 ### App Store (zh-Hans)
 
